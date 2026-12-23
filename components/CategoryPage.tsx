@@ -1,0 +1,10 @@
+import Link from "next/link";
+import Navbar from "./Navbar";
+import {catalog,categories,categoryLabel,sourceLabel,summary,type CatalogCategory,type Lang} from "@/data/catalog";
+import {categoryPath} from "@/lib/category-paths";
+import {jsonLd,SITE} from "@/lib/site-seo";
+export default function CategoryPage({id,lang}:{id:CatalogCategory;lang:Lang}){
+ const tr=lang==="tr",base="/"+lang,items=catalog.filter(t=>t.categories.includes(id)),label=categoryLabel(id,lang);
+ const schema={"@context":"https://schema.org","@type":"ItemList",name:label,itemListElement:items.map((t,i)=>({"@type":"ListItem",position:i+1,url:SITE+base+"/"+t.slug,name:t.name}))};
+ return <><Navbar lang={lang}/><main className="ap-wrap ap-page"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:jsonLd(schema)}}/><div className="ap-breadcrumb"><Link href={base}>{tr?"Keşfet":"Discover"}</Link> / {label}</div><h1>{tr?label+" için yapay zekâ araçları":label+" AI tools"}</h1><p className="ap-lead">{tr?"Araçların kullanım alanlarını ve resmî kaynaklarını incele.":"Explore tool use cases and official sources."} · {items.length} {tr?"araç":"tools"}</p><div className="ap-role-grid ap-category-links">{categories.map(c=><Link key={c.id} aria-current={c.id===id?"page":undefined} className={"ap-secondary "+(c.id===id?"ap-on":"")} href={categoryPath(c.id,lang)}>{c[lang]}</Link>)}</div><section className="ap-tools-grid ap-section">{items.map(t=><article className="ap-tool-card" key={t.slug}><div className="ap-card-top"><span className="ap-tool-logo">{t.logo?<img src={t.logo} alt="" loading="lazy"/>:t.name[0]}</span><div className="ap-card-title"><Link href={base+"/"+t.slug}><h2>{t.name}</h2></Link><span className="ap-source-label">{sourceLabel(t,lang)}</span></div></div><p>{summary(t,lang)}</p><div className="ap-card-actions"><Link href={base+"/"+t.slug}>{tr?"İncele":"Details"}</Link><a href={t.sourceUrl} target="_blank" rel="noopener noreferrer">{tr?"Resmî kaynak":"Official source"} ↗</a></div></article>)}</section></main></>;
+}

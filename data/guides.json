@@ -1,0 +1,1421 @@
+[
+  {
+    "slug": "akademisyenler-icin-yapay-zeka-araclari",
+    "enSlug": "ai-tools-for-academics",
+    "tools": [
+      "semantic-scholar",
+      "researchrabbit",
+      "elicit"
+    ],
+    "tr": {
+      "title": "Akademisyenler için yapay zekâ araçlarıyla literatür taraması",
+      "lead": "Bir araştırma sorusundan başlayıp hangi makaleyi neden seçtiğini gösteren bir okuma listesi hazırla.",
+      "sections": [
+        [
+          "Aramayı iki kavrama indir",
+          "“Üretken yapay zekâ öğrencilerin eleştirel düşünmesini nasıl etkiliyor?” sorusunu ele alalım. Semantic Scholar’da önce “generative AI” ve “critical thinking” ifadelerini birlikte ara. Sonra “university students” ekleyerek hangi çalışmaların dışarıda kaldığını not et. İkinci aramada kaybolan bir çalışma, örneklemi özetinde belirtmemiş olabilir."
+        ],
+        [
+          "Atıf ağını karşı görüş bulmak için kullan",
+          "Konuna yakın iki makaleyi ResearchRabbit’te başlangıç noktası olarak kullan. Birinin kaynakçasından daha eski bir çalışma, diğerine atıf verenlerden daha yeni bir çalışma seç. Aynı yazar grubunun sürekli tekrarlanması, farklı yöntem kullanan bir çalışma aramak için iyi bir gerekçedir."
+        ],
+        [
+          "Ölçülen değişkeni kaydet",
+          "Elicit ile keşfettiğin adayları da aynı tabloya ekle. Her satırda DOI, örneklem, ölçüm yöntemi, ilgili sayfa ve dahil etme gerekçesi bulunsun. “Eleştirel düşünmem gelişti” diyen katılımcılarla bir beceri testinde daha yüksek puan alanlar farklı türde kanıt sunar. Bu ayrımı tam metinden kontrol et. Kurumunun izin vermediği analiz veya yorum adımlarında yapay zekâ kullanma."
+        ]
+      ],
+      "label": "Deneme görevi",
+      "example": "Bir makalenin yalnızca yayımlanmış özetini kullan. Örneklemi ve ölçüm aracını gösteren cümleleri aynen aktar. Bulamadığın alanlara “özette belirtilmemiş” yaz. Bulguları yorumlama."
+    },
+    "en": {
+      "title": "AI tools for academics doing a literature review",
+      "lead": "Turn a question into a reading list that records why each study belongs there.",
+      "sections": [
+        [
+          "Start with two concepts",
+          "Take the question “How does generative AI affect students’ critical thinking?” Search Semantic Scholar for “generative AI” and “critical thinking”, then add “university students”. Note which papers disappear. One may have omitted the population from its abstract."
+        ],
+        [
+          "Look for contrary evidence in the citation network",
+          "Use two relevant papers as seeds in ResearchRabbit. Choose an older study from the references of one and a newer paper citing the other. If the same group of authors keeps appearing, look for a study that uses a different method."
+        ],
+        [
+          "Record what was actually measured",
+          "Add candidates found with Elicit to the same sheet. Record the DOI, sample, measure, page and inclusion reason. Self-reported improvement and a higher score on a skills test are different kinds of evidence. Check the full text and follow institutional restrictions on AI-assisted analysis and interpretation."
+        ]
+      ],
+      "label": "Try this",
+      "example": "Use only the published abstract. Quote the sentences identifying the sample and measurement instrument. Mark missing fields “not stated in the abstract”. Do not interpret the results."
+    },
+    "cover": "/covers/akademisyenler-icin-yapay-zeka-araclari.webp"
+  },
+  {
+    "slug": "yds-icin-yapay-zeka-araclari",
+    "enSlug": "ai-tools-for-yds-preparation",
+    "tools": [
+      "chatgpt",
+      "deepl",
+      "google-gemini"
+    ],
+    "tr": {
+      "title": "YDS çalışmak için yapay zekâ araçları ve örnek sorular",
+      "lead": "Bir bağlaç sorusunu çöz, yanlış seçeneklerin gerekçesini incele ve aynı kuralı ertesi gün yeniden dene.",
+      "sections": [
+        [
+          "Önce cevabını işaretle",
+          "Özgün alıştırma: “___ the sample was small, the researchers detected a clear pattern.” Seçenekler A) Although, B) Because of, C) Despite, D) Unless, E) In addition to. Çözümü okumadan önce boşluğun arkasından tam cümle mi yoksa isim grubu mu geldiğini belirle."
+        ],
+        [
+          "Cevabı iki süzgeçten geçir",
+          "Doğru cevap A. “The sample was small” özne ve yüklem içerir. B, C ve E bu yapıda doğrudan tam cümle alamaz. Unless bir koşul kurar. Burada küçük örnekleme rağmen belirgin bir örüntü bulunması beklenmedik bir sonuçtur. “Despite the small sample” yazsaydık C de uygun bir yapıya dönüşürdü."
+        ],
+        [
+          "Yanlışını tekrar kartına çevir",
+          "ChatGPT veya Gemini’den aynı anlamı farklı bir konuda sınamasını iste. DeepL’de iki doğru cümlenin çevirisini karşılaştır. Türkçede ikisi de “rağmen” anlamı verebilir. Kartın ön yüzüne boşluklu İngilizce cümleyi, arkasına hangi yapının gerektiğini yaz. Ertesi gün seçeneklere bakmadan çöz. Sınav formatını ÖSYM’nin yayımladığı örneklerle kontrol et."
+        ]
+      ],
+      "label": "Çalışma komutu",
+      "example": "Although ve despite için iki özgün boşluk doldurma sorusu hazırla. Cevapları ben seçene kadar sakla. Sonra her yanlış seçeneği dil bilgisi veya anlam açısından açıkla."
+    },
+    "en": {
+      "title": "How to study for the YDS with AI and sample questions",
+      "lead": "Solve a connector question, examine the distractors and practise the same rule again tomorrow.",
+      "sections": [
+        [
+          "Choose before asking for help",
+          "Original exercise: “___ the sample was small, the researchers detected a clear pattern.” Choose A) Although, B) Because of, C) Despite, D) Unless, E) In addition to. First decide whether the gap is followed by a clause or a noun phrase."
+        ],
+        [
+          "Check both grammar and meaning",
+          "A is correct. “The sample was small” has a subject and a verb. B, C and E cannot directly take that clause here. Unless introduces a condition. The sentence expresses a surprising result despite the small sample. Rewriting the opening as “Despite the small sample” makes C work."
+        ],
+        [
+          "Turn the mistake into a review card",
+          "Ask ChatGPT or Gemini to test the same contrast on a new topic. Compare translations of the two correct sentences in DeepL. Both may translate to the same Turkish phrase. Put the English gap on the front of a card and the required structure on the back. Try it tomorrow without choices. Check the exam format against official ÖSYM examples."
+        ]
+      ],
+      "label": "Practice prompt",
+      "example": "Write two original gap-fill questions on although and despite. Wait for my answers. Then explain each distractor in terms of grammar or meaning."
+    },
+    "cover": "/covers/yds-icin-yapay-zeka-araclari.webp"
+  },
+  {
+    "slug": "e-ticaret-urun-fotografi-yapay-zeka",
+    "enSlug": "ai-product-photography-for-ecommerce",
+    "tools": [
+      "photoroom",
+      "adobe-firefly",
+      "canva"
+    ],
+    "tr": {
+      "title": "E-ticaret için yapay zekâ ile ürün fotoğrafı hazırlama",
+      "lead": "Tek bir kupa fotoğrafından sade bir ilan görseli ve kullanım sahnesi üretirken ürünün gerçek özelliklerini koru.",
+      "sections": [
+        [
+          "Ürünü referans olarak sakla",
+          "Gün ışığında, desensiz fonda bir kupa çek. Kulpun içi ve tabanın tamamı görünsün. Orijinali ayrı tut. Photoroom gibi bir ürün görseli aracında arka planı ayırdıktan sonra kulpun içindeki boşluğu ve kenarlardaki yansımaları büyüterek incele. Beyaz zeminde kaybolan ince çizgiler koyu bir geçici fonda kolayca fark edilir."
+        ],
+        [
+          "Sahneyi ayrı üret",
+          "Firefly ile boş bir masa sahnesi hazırla. Kupayı ayrı katman olarak eklemek, modelin logoyu yeniden çizmesi riskini azaltır. Işığın soldan geldiği bir fotoğrafta gölge sağa düşmelidir. Yanına ölçeği belirsiz bir nesne eklemek kupayı olduğundan büyük gösterebilir."
+        ],
+        [
+          "İlanı telefonda kontrol et",
+          "Canva’da mağazanın istediği en boy oranına göre bir kopya hazırla. Küçük önizlemede kulp kesiliyor mu? Renk, desen ve kutu içeriği gerçekle uyumlu mu? Aksesuarların dahil olduğu izlenimi oluşuyorsa sahneyi sadeleştir. Satış kanalının ana görsel kurallarını ve kullandığın varlıkların ticari haklarını yayımlamadan önce incele."
+        ]
+      ],
+      "label": "Arka plan komutu",
+      "example": "Sabah ışığı soldan gelen açık meşe masa. Ortada ürün için boş alan, arka planda hafif bulanık mutfak. Masada nesne, yazı veya marka bulunmasın."
+    },
+    "en": {
+      "title": "AI product photography for online shops",
+      "lead": "Make a clean listing image and a lifestyle scene from one mug photo while preserving the actual product.",
+      "sections": [
+        [
+          "Keep an untouched reference",
+          "Photograph a mug in daylight against a plain background. Include the entire base and handle. Save the original. After isolating the product in a tool such as Photoroom, zoom in on the handle and reflective edges. A temporary dark background reveals missing edges that are hard to see on white."
+        ],
+        [
+          "Generate the setting separately",
+          "Create an empty tabletop scene with Firefly. Placing the original mug on a separate layer reduces the risk of redrawing the logo. If light comes from the left, the shadow should fall to the right. Props of uncertain scale may misrepresent the size of the mug."
+        ],
+        [
+          "Check the listing on a phone",
+          "Use Canva to prepare a copy in the marketplace’s required aspect ratio. Check the thumbnail for a cropped handle, changed colours or misleading accessories. Remove anything that looks included in the order if it is sold separately. Review listing rules and rights to the assets before publishing."
+        ]
+      ],
+      "label": "Background prompt",
+      "example": "An empty light oak tabletop with morning light from the left. Leave space in the centre for a product. Softly blurred kitchen behind it. No objects, text or branding on the table."
+    },
+    "cover": "/covers/e-ticaret-urun-fotografi-yapay-zeka.webp"
+  },
+  {
+    "slug": "ucretsiz-pdf-analiz-araclari",
+    "enSlug": "free-pdf-analysis-tools",
+    "tools": [
+      "chatgpt",
+      "claude",
+      "notebooklm"
+    ],
+    "tr": {
+      "title": "Ücretsiz PDF analizi için araç seçimi ve kaynak kontrolü",
+      "lead": "Bir raporu özetlemeden önce dosya erişimini, tablo okuma doğruluğunu ve sayfa referanslarını küçük bir örnekle sına.",
+      "sections": [
+        [
+          "Önce dosyayı tanı",
+          "PDF’de bir cümleyi seçip düz metne yapıştır. Harfler bozuksa veya hiçbir şey seçemiyorsan belge taranmış olabilir. Önce güvenilir bir yerel optik karakter tanıma aracıyla metni çıkar. Ondalık virgülleri ve eksi işaretlerini orijinalle karşılaştır. Gizli dosyaları çevrim içi servise aktarma."
+        ],
+        [
+          "Ücretsiz erişimi görev bazında dene",
+          "ChatGPT ve Claude için plan bağlantılarını aşağıda bulabilirsin. Hesabında PDF yükleme, sayfa sınırı ve kalan kullanım hakkını kontrol et. Kaynaklarla çalışmak için Google’ın not defteri aracını da inceleyebilirsin. Dosya yükleme kapalıysa paylaşımına izin verilen kısa bir metni sayfa numarasıyla yapıştır. Bu yöntem yalnızca seçtiğin bölüm hakkında bilgi verir."
+        ],
+        [
+          "Tabloyu tek hücreyle sınamaya başla",
+          "Örnek olarak 2024 sütunundaki “12,5” değeri 2025’te “15,0” olmuşsa fark 2,5 birimdir. Yüzde değişim ise 2,5 ÷ 12,5 × 100 = %20 olur. Araçtan her iki sütunun başlığını da iste. Yanlış yıl, yanlış birim ya da uydurma sayfa numarası görürsen uzun özeti kullanmadan önce hatayı gider."
+        ]
+      ],
+      "label": "Kaynaklı özet komutu",
+      "example": "Yalnızca verdiğim sayfalardan üç bulgu çıkar. Her birine kısa alıntı, basılı sayfa numarası ve varsa tablo başlığı ekle. Göremediğin bilgiyi tahmin etme."
+    },
+    "en": {
+      "title": "Choosing a free PDF analysis workflow and checking citations",
+      "lead": "Check file access, table extraction and page references on a small sample before summarising a report.",
+      "sections": [
+        [
+          "Identify the type of document",
+          "Copy a sentence into a plain text editor. If nothing is selectable or letters are garbled, you may have a scan. Extract the text with a trusted local OCR tool. Compare decimal separators and minus signs against the original. Keep confidential files offline."
+        ],
+        [
+          "Test what the free tier actually covers",
+          "Check the ChatGPT and Claude plan links below for upload access, page limits and remaining allowance. You can also examine Google’s notebook tool for source-based work. If uploads are unavailable, paste a short permitted extract with its page number. This only supports conclusions about that extract."
+        ],
+        [
+          "Start with a single table cell",
+          "If a value rises from 12.5 in 2024 to 15.0 in 2025, the difference is 2.5 units. The relative change is 2.5 ÷ 12.5 × 100 = 20%. Ask for both column headings. Resolve wrong years, units or invented page numbers before relying on a longer summary."
+        ]
+      ],
+      "label": "Evidence prompt",
+      "example": "Extract three findings from the supplied pages only. Include a short quote, printed page number and table heading where applicable. Do not guess missing details."
+    },
+    "cover": "/covers/ucretsiz-pdf-analiz-araclari.webp"
+  },
+  {
+    "slug": "turkce-destekleyen-yapay-zeka-araclari",
+    "enSlug": "how-to-test-turkish-language-support",
+    "tools": [
+      "yandex-ai",
+      "chatgpt",
+      "google-gemini"
+    ],
+    "tr": {
+      "title": "Türkçe destekleyen yapay zekâ araçlarını nasıl seçersin?",
+      "lead": "Türkçe arayüz, doğal yazım ve ses tanıma özelliklerini üç ayrı görevle değerlendir.",
+      "sections": [
+        [
+          "Dil desteği hangi özellik için gerekiyor?",
+          "Türkçe menüye ihtiyaç duyuyorsan hesap ayarlarında dil seçimini ve yardım sayfalarını incele. Katalogda Türkçe desteğine örnek olarak Yandex AI’ın Türkçe ürün sayfasını bulabilirsin. ChatGPT ve Gemini’yi de aşağıdaki yazım testiyle karşılaştırabilirsin. Bir aracın Türkçe yanıt vermesi tüm menüleri ve ses özelliklerini doğrulamaz."
+        ],
+        [
+          "Tarih ve özel isimleri koruyor mu?",
+          "“İpek, 3 Nisan’daki toplantıyı 13 Nisan’a erteledi” cümlesini kısa bir duyuruya dönüştür. Sonuçta kimin değişikliği yaptığı, ilk tarih ve yeni tarih korunmalı. Ardından “Iğdır” ve “İzmir” sözcüklerini küçük harfe çevirmesini iste. Beklenen sonuç “ığdır” ve “izmir”. İngilizce harf kuralları bazı dönüşümleri bozabilir."
+        ],
+        [
+          "Ses ve metni ayrı puanla",
+          "Ses özelliği varsa kendi sesinle “Saat on dört otuzda, üç yüz elli lira” cümlesini kaydet. Saat ve tutar doğru mu? Her görev için geçti, düzeltilmeli veya desteklenmiyor diye not al. Yazı odaklı bir seçimde ses özelliğinin olmaması kararını gereksiz yere etkilemesin."
+        ]
+      ],
+      "label": "Yazım testi",
+      "example": "“İpek, 3 Nisan’daki toplantıyı 13 Nisan’a erteledi.” Bu bilgiyi iki cümlelik resmî bir duyuruya dönüştür. Yeni bir saat veya gerekçe ekleme."
+    },
+    "en": {
+      "title": "How to test AI tools for Turkish language support",
+      "lead": "Evaluate Turkish menus, natural writing and speech recognition with separate tests.",
+      "sections": [
+        [
+          "Which feature needs Turkish?",
+          "If you need Turkish menus, check the account language settings and help pages. Yandex AI has a Turkish product page in the directory. You can also compare ChatGPT and Gemini with the writing test below. A Turkish reply alone cannot establish support for menus or audio."
+        ],
+        [
+          "Does it preserve dates and proper names?",
+          "Turn “İpek, 3 Nisan’daki toplantıyı 13 Nisan’a erteledi” into a short notice. Check that the person and both dates survive. Then ask for the lowercase forms of Iğdır and İzmir. Expect “ığdır” and “izmir”. English casing rules can distort Turkish words."
+        ],
+        [
+          "Score speech and text separately",
+          "If speech is available, record yourself saying “Saat on dört otuzda, üç yüz elli lira”. Check for 14:30 and 350 lira. Mark each task as passed, needs editing or unsupported. Give audio little weight if your work is mostly writing."
+        ]
+      ],
+      "label": "Writing test",
+      "example": "Rewrite “İpek, 3 Nisan’daki toplantıyı 13 Nisan’a erteledi” as a formal two-sentence Turkish notice. Do not add a time or reason."
+    },
+    "cover": "/covers/turkce-destekleyen-yapay-zeka-araclari.webp"
+  },
+  {
+    "slug": "chatgpt-alternatifleri-en-iyi-chatbotlar",
+    "enSlug": "old",
+    "tools": [
+      "claude",
+      "google-gemini",
+      "yandex-ai"
+    ],
+    "tr": {
+      "title": "ChatGPT alternatifleri için üç araç, tek karşılaştırma testi",
+      "lead": "Claude, Gemini ve Yandex AI arasında seçim yaparken aynı kısa metni kullanarak hataları görünür hale getir.",
+      "sections": [
+        [
+          "Görevini bir cümleyle tanımla",
+          "Uzun bir metinden kısa bir karar özeti çıkaracaksan Claude’u, bir çalışma planı hazırlayacaksan Gemini’yi, Türkçe bir arama sorusuyla başlayacaksan Yandex AI’ı deneyebilirsin. Bunlar birer başlangıç önerisi. Karşılaştırma için üçüne de aynı görevi ver ve ilk yanıtları sakla."
+        ],
+        [
+          "Eksik bilgiyi özellikle bırak",
+          "Örnek not: “Atölye cuma günü 12 kişiyle yapılacak. İki kişi uzaktan katılacak. Salon henüz belli değil.” İyi bir özet toplamı 14 yapmaz ve salon adı uydurmaz. Araç tarih üretirse hangi ifadeye dayandığını sor. Tarihsiz bir metindeki “cuma” tek başına takvim gününü belirlemez."
+        ],
+        [
+          "Düzeltme süresini ölç",
+          "Doğru sayı, belirsizliğin korunması ve istenen biçim için birer puan ver. Eşitlikte ikinci bir örnekle tekrar dene. Birini her gün kullanacaksan gerçek işine uygunluk için düzenlemeye harcadığın süreyi ve hesabındaki kotaları da kaydet."
+        ]
+      ],
+      "label": "Karşılaştırma komutu",
+      "example": "Atölye cuma günü 12 kişiyle yapılacak. İki kişi uzaktan katılacak. Salon henüz belli değil. Bu nottan bir satır duyuru ve bir satır açık konu çıkar. Bilgi ekleme."
+    },
+    "en": {
+      "title": "How to compare three ChatGPT alternatives on one task",
+      "lead": "Use one short passage to expose mistakes when comparing Claude, Gemini and Yandex AI.",
+      "sections": [
+        [
+          "Define a single job",
+          "Try Claude for a decision summary, Gemini for a study plan or Yandex AI for a Turkish search query. These are possible starting points. To compare them fairly, give each the same task and keep the first responses."
+        ],
+        [
+          "Deliberately leave one detail out",
+          "Sample note: “The workshop will take place on Friday with 12 participants. Two will join remotely. The room is undecided.” A sound summary keeps the total at 12 and leaves the room open. A bare weekday cannot establish a calendar date."
+        ],
+        [
+          "Measure editing time",
+          "Award one point each for accurate numbers, preserved uncertainty and correct format. Repeat with a second example in case of a tie. Track editing time and the limits in your account if this is a daily task."
+        ]
+      ],
+      "label": "Comparison prompt",
+      "example": "The workshop is on Friday for 12 participants. Two will join remotely. The room is undecided. Write one announcement line and one open question. Add no facts."
+    },
+    "cover": "/covers/chatgpt-alternatifleri-en-iyi-chatbotlar.webp"
+  },
+  {
+    "slug": "yapay-zeka-ajanlari-ile-para-kazanma-rehberi-2026",
+    "enSlug": "old",
+    "tools": [
+      "n8n",
+      "make",
+      "zapier"
+    ],
+    "tr": {
+      "title": "Tek kişilik işletmeler için 5 yapay zekâ otomasyonu",
+      "lead": "Müşteri talebinden haftalık rapora kadar beş işi ayır ve hangi kararlarda insan onayı gerektiğini belirle.",
+      "sections": [
+        [
+          "Talep sınıflandırma ve eksik bilgi kontrolü",
+          "İlk akışta gelen örnek mesajları teklif, destek ve diğer olarak ayır. İkinci akışta teklif taleplerinde adet ve teslim tarihini kontrol et. “Gelecek hafta lazım” ifadesini kesin tarihe dönüştürme. Bekleyenler listesine bir açıklama sorusu ekle. Basit alan kontrolü için form kuralları yeterli olabilir."
+        ],
+        [
+          "Teklif taslağı ve takip hatırlatıcısı",
+          "Üçüncü akışta onaylı ürün tablosundan fiyat alarak bir teklif taslağı hazırla. Ürün kodu eşleşmiyorsa akışı durdur. Dördüncü akışta yalnızca yanıt bekleyen tekliflere hatırlatıcı oluştur. Müşteriye ileti gönderme, indirim tanımlama ve ödeme adımlarını manuel onaya bırak."
+        ],
+        [
+          "Haftalık raporun maliyetini hesapla",
+          "Beşinci akışta açık talepleri say ve gecikenleri listele. n8n, Make veya Zapier ile deneme yaparken önce hayalî veriler kullan. Örneğin haftada 20 talepte üçer dakika kazanıp hataları düzeltmek için 25 dakika harcıyorsan net kazanç 35 dakikadır. Abonelik ve bakım maliyetini ayrıca hesaba kat."
+        ]
+      ],
+      "label": "Deneme girdisi",
+      "example": "“Mavi modelden 25 adet istiyorum, gelecek hafta lazım.” Alanlar: ürün, adet, kesin tarih, eksik bilgi. Müşteriye göndermeden tek bir açıklama sorusu hazırla."
+    },
+    "en": {
+      "title": "Five AI automations for a one-person business",
+      "lead": "Map five tasks from intake to weekly reporting and decide where human approval is needed.",
+      "sections": [
+        [
+          "Classify enquiries and find missing details",
+          "First sort sample requests into quotes, support and other. Then check quantity and delivery dates on quote requests. Keep “next week” unresolved and queue a clarification question. Simple form rules may cover the field checks."
+        ],
+        [
+          "Draft quotes and schedule follow-ups",
+          "Build the third workflow around a draft quote using an approved price list. Stop when the product code is missing. The fourth creates reminders only for outstanding quotes. Require approval before sending messages, applying discounts or collecting payment."
+        ],
+        [
+          "Count the cost of the weekly report",
+          "The fifth workflow counts open requests and lists overdue items. Try n8n, Make or Zapier with fictional records first. Saving three minutes across 20 enquiries yields 60 minutes. After 25 minutes of corrections, 35 minutes remain. Budget separately for subscriptions and maintenance."
+        ]
+      ],
+      "label": "Test input",
+      "example": "“I need 25 of the blue model next week.” Extract item, quantity, exact date and missing details. Draft one clarification question without sending it."
+    },
+    "cover": "/covers/yapay-zeka-ajanlari-ile-para-kazanma-rehberi-2026.webp"
+  },
+  {
+    "slug": "en-iyi-yapay-zeka-araclari-2026-ai-tools-listesi",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt",
+      "claude",
+      "google-gemini",
+      "elicit",
+      "researchrabbit",
+      "semantic-scholar",
+      "notebooklm",
+      "claude-code",
+      "copilot",
+      "cursor",
+      "v0",
+      "lovable",
+      "bolt",
+      "canva",
+      "adobe-firefly",
+      "photoroom",
+      "runway",
+      "capcut",
+      "descript",
+      "elevenlabs",
+      "deepl",
+      "grammarly",
+      "n8n",
+      "make",
+      "zapier"
+    ],
+    "tr": {
+      "title": "İş ve eğitim için 25 yapay zekâ aracı nasıl karşılaştırılır?",
+      "lead": "Yedi çalışma alanındaki 25 aracı incele ve kendi görevin için iki aday seç.",
+      "sections": [
+        [
+          "Yazı, araştırma ve dil",
+          "Bir raporu düzenlemek için ChatGPT, Claude veya Gemini ile başla. Kaynak taramasında Semantic Scholar ve Elicit’i, atıf bağlantılarında ResearchRabbit’i, elindeki belgelerde Google’ın not defteri aracını incele. Çeviri için DeepL, İngilizce metin düzenleme için Grammarly ile küçük bir paragrafı dene. Çeviride özel isimlerin ve olumsuzlukların korunduğunu doğrula."
+        ],
+        [
+          "Kod ve web geliştirme",
+          "Mevcut bir projede Claude Code, GitHub Copilot ve Cursor ile aynı küçük hatayı çözmeyi deneyebilirsin. Boş bir sayfadan başlıyorsan v0, Lovable ve Bolt’a aynı kayıt formunu tarif et. Mobil görünümü, hatalı e-posta girişini ve verinin nereye kaydedildiğini incele. Deneme sırasında gerçek kullanıcı verisi kullanma."
+        ],
+        [
+          "Görsel, medya ve iş akışları",
+          "Görsel tasarım için Canva, Firefly ve Photoroom’u incele. Video veya ses projesinde Runway, CapCut, Descript ve ElevenLabs farklı aşamalara karşılık gelebilir. İş akışı için n8n, Make ve Zapier’i karşılaştır. Önce örnek bir çıktı üret, sonra dışa aktarma, ticari kullanım ve maliyet koşullarına bak."
+        ]
+      ],
+      "label": "Seçim notu",
+      "example": "Görevim: __. İki adayım: __. Kabul edilebilir çıktı: __. İlk denemede kaç düzeltme gerekti? Hangi sınır ikinci kullanımımı engelledi?"
+    },
+    "en": {
+      "title": "How to compare 25 AI tools for work and study",
+      "lead": "Explore 25 tools across seven areas of work and pick two candidates for a real task.",
+      "sections": [
+        [
+          "Writing, research and language",
+          "Start with ChatGPT, Claude or Gemini for editing. Explore Semantic Scholar and Elicit for literature search, ResearchRabbit for citations and Google’s notebook tool for documents you already have. Try DeepL for translation and Grammarly for English editing. Check proper names and negations."
+        ],
+        [
+          "Code and web development",
+          "For an existing project, try the same small bug with Claude Code, GitHub Copilot and Cursor. For a new site, describe the same signup form to v0, Lovable and Bolt. Check mobile layout, invalid email handling and storage using dummy records."
+        ],
+        [
+          "Visuals, media and workflows",
+          "Explore Canva, Firefly and Photoroom for images. Runway, CapCut, Descript and ElevenLabs can suit different stages of video or audio work. Compare n8n, Make and Zapier for workflows. Produce one sample before checking export options, commercial rights and cost."
+        ]
+      ],
+      "label": "Decision note",
+      "example": "My task: __. Two candidates: __. Acceptable output: __. How many fixes were needed? What blocked the second attempt?"
+    },
+    "cover": "/covers/en-iyi-yapay-zeka-araclari-2026-ai-tools-listesi.webp"
+  },
+  {
+    "slug": "en-iyi-ucretsiz-yapay-zeka-araclari-2026",
+    "enSlug": "old",
+    "tools": [
+      "semantic-scholar",
+      "elicit",
+      "chatgpt",
+      "claude",
+      "lovable",
+      "v0",
+      "bolt"
+    ],
+    "tr": {
+      "title": "Ücretsiz yapay zekâ araçlarıyla hangi işler yapılabilir?",
+      "lead": "Araştırma, yazı ve web geliştirmede ücretsiz kullanımın nerede bitebileceğini üç küçük görevle kontrol et.",
+      "sections": [
+        [
+          "Araştırma için bir kaynak listesi",
+          "Semantic Scholar’da araştırma konunu ara ve üç çalışmanın başlığını, yılını, DOI bilgisini not al. Elicit’te aynı sorudan yola çıkarak farklı bir aday bulmayı dene. Arama ücretsiz olsa bile makalenin tam metni erişime kapalı olabilir. Açık erişimli sürüm veya üniversite kütüphanesi seçeneklerini kontrol et."
+        ],
+        [
+          "Yazı için iki düzeltme turu",
+          "ChatGPT veya Claude ile kısa bir paragraf düzenle. İlk turda anlamı değiştirmeden kısaltmasını, ikinci turda hangi bilgileri çıkardığını göstermesini iste. Ücretsiz kullanım sınırına takılıyorsan yarım kalan işi kaydet. Geçici deneme ve yenilenen ücretsiz kota arasındaki farkı plan sayfasında incele."
+        ],
+        [
+          "Web sitesi için gerçek maliyet",
+          "Lovable, v0 veya Bolt ile tek sayfalık bir tanıtım taslağı dene. İlk üretimden sonra bir renk ve bir form alanı değiştir. Üç adımın harcadığı kredileri not et. Alan adı, barındırma, veri saklama ve yayından sonraki değişiklikleri ayrı bütçele. Güncel planı aşağıdaki bağlantılardan kontrol et."
+        ]
+      ],
+      "label": "Kontrol listesi",
+      "example": "Ücretsiz hakkım ne zaman yenileniyor? Kart gerekiyor mu? İptal tarihi var mı? Çıktımı indirebiliyor muyum? Yayın ve ticari kullanım hangi koşullara bağlı?"
+    },
+    "en": {
+      "title": "What can you do with free AI tools?",
+      "lead": "Test where free access runs out using three small tasks in research, writing and web development.",
+      "sections": [
+        [
+          "Build a reading list",
+          "Search Semantic Scholar and record the title, year and DOI of three papers. Try the same question in Elicit. Even if search is free, full text may require access. Check for an open version or use your university library."
+        ],
+        [
+          "Allow two rounds of editing",
+          "Edit a short paragraph with ChatGPT or Claude. Ask for a shorter version, then for a list of omitted details. Save unfinished work if a limit intervenes. Check whether access is a temporary trial or a recurring allowance."
+        ],
+        [
+          "Estimate the cost of a website",
+          "Try a one-page prototype with Lovable, v0 or Bolt. Change one colour and one form field afterwards. Record the credits consumed across all three steps. Budget for hosting, a domain, storage and future edits separately. Check current plans below."
+        ]
+      ],
+      "label": "Checklist",
+      "example": "When does the allowance reset? Is a card required? Is there a cancellation deadline? Can I export my work? What are the publishing and commercial terms?"
+    },
+    "cover": "/covers/en-iyi-ucretsiz-yapay-zeka-araclari-2026.webp"
+  },
+  {
+    "slug": "chatgpt-nasil-kullanilir-2026-prompt-ornekleri",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt"
+    ],
+    "tr": {
+      "title": "ChatGPT nasıl kullanılır? Üç örnekle daha net komutlar",
+      "lead": "Kısa bir notu e-postaya, çalışma planına ve kontrol listesine dönüştürürken aynı yöntemi uygula.",
+      "sections": [
+        [
+          "E-posta için sınır koy",
+          "“Bir e-posta yaz” yerine alıcıyı, amacı ve bilinmeyenleri belirt. Örnek: “Tedarikçiye 12 kutu için sevk tarihini soran, en fazla 60 kelimelik nazik bir e-posta yaz. Fiyat ve teslim tarihi ekleme.” Göndermeden önce sayıyı ve muhatabı kontrol et."
+        ],
+        [
+          "Çalışma planında süreyi topla",
+          "“Haftada dört gün, günde 25 dakikam var. İlk iki günü kelime, son iki günü okuma için planla. Her oturuma beş dakika tekrar dahil et.” Yanıttaki tüm süreleri topla. Beklenen toplam 100 dakika, bunun 20 dakikası tekrardır. Plan bu sınırı aşıyorsa hangi etkinliğin kısaltılacağını belirt."
+        ],
+        [
+          "Kararları önerilerden ayır",
+          "Toplantı notlarını işlerken “kararlaştırıldı” ile “önerildi” kelimelerini özellikle kontrol et. Taslağı iki bölüme ayır ve her maddeye dayanak cümlesini eklet. Gerçek toplantı notlarını paylaşmadan önce kurumunun kurallarına uy ve kişisel bilgileri çıkar."
+        ]
+      ],
+      "label": "Örnek komut",
+      "example": "“Katalog salı günü güncellenecek. Yeni bir logo önerildi.” Kararları ve önerileri ayrı yaz. Sorumlusu belli olmayan görevlere isim ekleme."
+    },
+    "en": {
+      "title": "How to use ChatGPT with three practical prompts",
+      "lead": "Turn notes into an email, a study plan and a checklist using one reusable method.",
+      "sections": [
+        [
+          "Set boundaries for an email",
+          "Specify the recipient, purpose and unknowns. Try “Write a polite email under 60 words asking our supplier for the dispatch date of 12 boxes. Do not add a price or delivery date.” Confirm the quantity and recipient before sending."
+        ],
+        [
+          "Check the time budget",
+          "“I have four 25-minute sessions. Spend the first two on vocabulary and the rest on reading. Include five minutes of revision per session.” Check that the schedule totals 100 minutes including 20 minutes of review. Specify what to shorten if it goes over."
+        ],
+        [
+          "Separate decisions from proposals",
+          "Check the distinction between “agreed” and “proposed” in meeting notes. Request separate sections and a supporting sentence for each item. Follow workplace rules and remove personal information before sharing any real notes."
+        ]
+      ],
+      "label": "Sample prompt",
+      "example": "“The catalogue will be updated on Tuesday. A new logo was proposed.” List decisions and suggestions separately. Do not assign names to unowned tasks."
+    },
+    "cover": "/covers/chatgpt-nasil-kullanilir-2026-prompt-ornekleri.webp"
+  },
+  {
+    "slug": "2026-yapay-zeka-kariyer-ve-yetenek-donusumu-rehberi",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt",
+      "claude",
+      "google-gemini"
+    ],
+    "tr": {
+      "title": "Yapay zekâ çağında iş başvurusu için beş beceri",
+      "lead": "Bir iş ilanı üzerinden görev tanımlama, veri ayıklama, doğrulama, düzenleme ve değerlendirme pratiği yap.",
+      "sections": [
+        [
+          "Görevi tanımla ve kişisel bilgileri ayıkla",
+          "Bir ilandaki gereklilikleri “zorunlu” ve “tercih sebebi” olarak ayır. İsim, telefon, adres ve eski müşterilerin bilgilerini paylaşmadan kendi deneyimlerinden üç örnek yaz. Asistandan bunları ilgili şartla eşleştirmesini iste. Eşleşmeyen şartlar için boşluk bırak."
+        ],
+        [
+          "Doğrula ve düzenle",
+          "“Haftalık sipariş raporu hazırladım” ifadesi taslakta “satışları yüzde 20 artırdım” biçimine dönüşmüşse kanıtlanamayan sonucu kaldır. Bunun yerine kullandığın aracı, raporu kimin için hazırladığını ve hangi karar için kullanıldığını kendi kayıtlarından ekle."
+        ],
+        [
+          "Sonucu değerlendir",
+          "Özgeçmişindeki her madde için iki soru sor. Bu cümleyi bir örnekle açıklayabilir miyim? İlandaki hangi ihtiyacı karşılıyor? Açıklayamadığın ifadeyi değiştir. En iyi kontrol, taslağı kapatıp aynı deneyimi bir dakikada kendi kelimelerinle anlatmaktır."
+        ]
+      ],
+      "label": "Mülakat alıştırması",
+      "example": "Haftalık sipariş raporu hazırlama deneyimimle ilgili üç takip sorusu sor. Soruları tek tek yönelt. Yanıtlarımda kanıtsız kalan ifadeleri en sonda göster."
+    },
+    "en": {
+      "title": "Five practical AI skills for a job application",
+      "lead": "Practise task definition, redaction, verification, editing and evaluation on one job listing.",
+      "sections": [
+        [
+          "Define the task and redact personal details",
+          "Separate requirements from preferences. Write three examples from your experience without names, contact information or customer details. Ask an assistant to match each to the relevant requirement. Leave gaps where there is no match."
+        ],
+        [
+          "Verify and edit",
+          "If “prepared weekly order reports” turns into “increased sales by 20%”, remove the unsupported claim. Draw on your own records for the tool used, intended audience and decision supported by the report."
+        ],
+        [
+          "Evaluate the result",
+          "Ask two questions for each bullet. Can I explain this with an example? Which requirement does it address? Revise anything you cannot substantiate. Close the draft and describe the experience aloud in your own words in one minute."
+        ]
+      ],
+      "label": "Interview rehearsal",
+      "example": "Ask three follow-up questions about my experience preparing weekly order reports. Ask one at a time. Flag unsupported statements at the end."
+    },
+    "cover": "/covers/2026-yapay-zeka-kariyer-ve-yetenek-donusumu-rehberi.webp"
+  },
+  {
+    "slug": "ai-ile-spotifydan-para-kazanma-rehberi-2026",
+    "enSlug": "old",
+    "tools": [
+      "suno",
+      "udio"
+    ],
+    "tr": {
+      "title": "Spotify için yapay zekâ ile müzik hazırlarken haklar ve gelir",
+      "lead": "Bir parçayı dağıtıma vermeden önce sesin, bestenin ve kaydın kaynağını belgeleyerek başla.",
+      "sections": [
+        [
+          "Parça dosyasında ne saklanır?",
+          "Sözlerin ilk taslağını, kullandığın ses örneklerinin lisansını ve üretim tarihindeki hesap koşullarını sakla. Başkasına ait bir sesi taklit etmek yerine kendi kaydını veya açıkça izin verilmiş bir sesi kullan. Dağıtımcının yapay zekâ beyanı isteyip istemediğini kontrol et."
+        ],
+        [
+          "Dinlenme sayısından gelire",
+          "Tek bir dinlenme fiyatıyla hesap yapmak yanıltabilir. Dağıtım raporundaki hak sahibi payını esas al. Örneğin eline 600 TL geçtiyse ve kapak ile dağıtım giderin 450 TL ise vergi öncesi fark 150 TL olur. Bu hesap bir gelir tahmini sunmaz."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Parça adı, katkıda bulunanlar, izin belgesi, dağıtım ücreti ve hesap özeti için birer sütun aç. İzni belirsiz bir kaydı yayıma gönderme."
+    },
+    "en": {
+      "title": "Rights and earnings when preparing AI music for Spotify",
+      "lead": "Document the origins of the voice, composition and recording before distribution.",
+      "sections": [
+        [
+          "What belongs in the release folder?",
+          "Save lyric drafts, sample licences and the terms of your account on the creation date. Use your own recording or a voice you have permission to use. Check whether your distributor requires an AI disclosure."
+        ],
+        [
+          "From streams to earnings",
+          "A flat rate per stream can mislead. Use your royalty statement. If your share is 600 TRY and artwork plus distribution cost 450 TRY, the difference before tax is 150 TRY. This illustrates bookkeeping only."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Create columns for track, contributors, permission, distribution fee and statement. Hold any release with unresolved rights."
+    },
+    "cover": "/covers/ai-ile-spotifydan-para-kazanma-rehberi-2026.webp"
+  },
+  {
+    "slug": "prompt-engineering-nedir-nasil-yapilir-rehberi",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt",
+      "claude"
+    ],
+    "tr": {
+      "title": "Prompt mühendisliği nedir? Dağınık bir nottan net görev çıkarma",
+      "lead": "Bir komutun işe yarayıp yaramadığını küçük bir kabul testiyle ölçebilirsin.",
+      "sections": [
+        [
+          "Eksik olanı görünür kıl",
+          "“Notları düzenle” komutu biçimi ve önceliği asistana bırakır. Bunun yerine hangi alanlara ihtiyacın olduğunu söyle. Örneğin bir toplantı notunda iş, sorumlu ve teslim tarihi yeterli olabilir. Metinde geçmeyen bilgilerin boş kalmasını iste."
+        ],
+        [
+          "Bir sınır durumu ekle",
+          "“Selin raporu hazırlayacak. Cuma sunum yapılabilir.” örneğinde sunum bir olasılıktır. Cuma gününü raporun teslim tarihi olarak gösteren çıktı hatalıdır. Komutuna önerileri alınmış kararlardan ayırma kuralı ekleyip tekrar dene."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Bu notu görev, sorumlu ve kesin tarih sütunlarına ayır. Belirsiz ifadeleri ayrı listele. Her satıra dayanak cümlesini ekle."
+    },
+    "en": {
+      "title": "Prompt engineering for turning messy notes into tasks",
+      "lead": "Measure a prompt against a small acceptance test.",
+      "sections": [
+        [
+          "Expose what is missing",
+          "“Organise my notes” leaves format and priorities open. Specify the fields you need. A meeting record might need a task, owner and deadline. Ask the assistant to leave absent facts blank."
+        ],
+        [
+          "Add an edge case",
+          "In “Selin will draft the report. A presentation might happen on Friday”, the presentation is tentative. A Friday report deadline would be invented. Ask for proposals to be separated from decisions and try again."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Extract tasks, owners and confirmed dates. List uncertain statements separately and quote the supporting sentence for each row."
+    },
+    "cover": "/covers/prompt-engineering-nedir-nasil-yapilir-rehberi.webp"
+  },
+  {
+    "slug": "poe-ai-nedir-poe-nasil-kullanilir-rehberi",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt",
+      "claude"
+    ],
+    "tr": {
+      "title": "Poe nedir? Farklı sohbet botlarını aynı soruyla karşılaştırma",
+      "lead": "Poe üzerinden erişebildiğin botları küçük bir metin deneyiyle karşılaştır.",
+      "sections": [
+        [
+          "Botun açıklamasını oku",
+          "Poe’da seçtiğin botun açıklamasında geliştirici, amaç ve varsa temel model bilgisini ara. Benzer isim taşıyan iki bot farklı talimatlarla yanıt verebilir. Kullanım bedelini veya puan tüketimini gönderimden önce hesabından kontrol et."
+        ],
+        [
+          "Aynı başlangıç noktasını kullan",
+          "Her botla yeni sohbet aç. Aynı paragrafı ve kelime sınırını kullan. Yanıtların sayıları koruyup korumadığına, eksik bilgiyi uydurup uydurmadığına ve düzenleme süresine bak. Tek deneme genel bir kalite sıralaması kurmaya yetmez."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "“24 kaydın 6 tanesi tamamlandı.” Yüzdeyi hesapla, kalan sayıyı ver ve bilinmeyen teslim tarihini ekleme. Beklenen sonuç yüzde 25 ve 18 kayıttır."
+    },
+    "en": {
+      "title": "What is Poe? Comparing bots with one question",
+      "lead": "Compare the bots available in your Poe account with a short text exercise.",
+      "sections": [
+        [
+          "Read the bot description",
+          "Check the bot creator, purpose and underlying model when listed. Similarly named bots can follow different instructions. Review the current cost or point usage in your account before sending."
+        ],
+        [
+          "Use the same starting point",
+          "Open a fresh chat with each bot. Use the same paragraph and word limit. Check numbers, invented details and editing time. A single trial cannot establish a general ranking."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "“Six of 24 records are complete.” Calculate the percentage and remaining count without adding a deadline. Expect 25 percent and 18 records."
+    },
+    "cover": "/covers/poe-ai-nedir-poe-nasil-kullanilir-rehberi.webp"
+  },
+  {
+    "slug": "sora-ai-nedir-ai-video-uretme-rehberi",
+    "enSlug": "old",
+    "tools": [
+      "runway",
+      "pika"
+    ],
+    "tr": {
+      "title": "Sora nedir? Metinden videoya geçerken sahne planlama",
+      "lead": "Sora örneğinden hareketle bir video fikrini farklı üretim araçlarında denenebilir bir çekim planına dönüştür.",
+      "sections": [
+        [
+          "Tek çekimi tarif et",
+          "Sora, OpenAI’ın video üretimi çalışmalarıyla ilişkilendirilen bir model adıdır. Erişim ve ürün durumu zamanla değişebilir. Buradaki deneyi erişebildiğin bir video aracıyla yap. Önce tek özne, tek hareket ve sabit kamera seç. Birden çok hareket hatanın nedenini bulmayı zorlaştırır."
+        ],
+        [
+          "Başlangıç ve bitişi karşılaştır",
+          "Bir kâğıt teknenin su üzerinde ilerlediğini düşün. İlk karedeki kıvrımlar son karede aynı mı? Gölge tekneyle birlikte hareket ediyor mu? Şekil değişiyorsa kamera hareketini kaldır ve daha kısa bir hareket dene. Başarılı çekimleri kurgu sırasında birleştir."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Sabit kamera, gün batımında sakin gölet. Tek beyaz kâğıt tekne soldan sağa ağır ağır ilerliyor. Kadraja başka bir nesne girmiyor."
+    },
+    "en": {
+      "title": "What is Sora? Planning a text-to-video scene",
+      "lead": "Use Sora as a starting point for a shot plan you can try in different video tools.",
+      "sections": [
+        [
+          "Describe one shot",
+          "Sora is a name associated with OpenAI’s video generation work. Availability can change. Use a video tool you can access. Start with one subject, one action and a fixed camera so you can isolate errors."
+        ],
+        [
+          "Compare the first and last frames",
+          "Imagine a paper boat crossing a pond. Do the folds survive the shot? Does its shadow move with it? If the shape changes, remove camera movement and shorten the action. Combine successful shots during editing."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Fixed camera on a still pond at sunset. A single white paper boat drifts slowly from left to right. Nothing else enters the frame."
+    },
+    "cover": "/covers/sora-ai-nedir-ai-video-uretme-rehberi.webp"
+  },
+  {
+    "slug": "openai-codex-nedir-codex-ile-kod-yazma-rehberi-prompt-ornekleri",
+    "enSlug": "old",
+    "tools": [
+      "codex",
+      "claude-code",
+      "copilot"
+    ],
+    "tr": {
+      "title": "Codex ile kod yazma rehberi ve ilk hata düzeltmesi",
+      "lead": "Bir formdaki boşluk hatasını önce yeniden üret, sonra küçük bir değişiklikle düzelt.",
+      "sections": [
+        [
+          "Beklenen davranışı tanımla",
+          "Örnek iletişim formu yalnızca boşluklardan oluşan bir adı kabul ediyor. Codex’e ilgili doğrulama kodunu göster ve önce hatanın nasıl oluştuğunu açıklamasını iste. Gerçek müşteri kayıtlarını, ortam dosyalarını ve erişim anahtarlarını paylaşma. Ayrı bir dalda çalış."
+        ],
+        [
+          "Düzeltmeyi üç girdide dene",
+          "Boş metin ve yalnızca boşluk içeren ad reddedilmeli. “ Ayşe Nur ” ise baştaki ve sondaki boşluklar temizlenerek kabul edilmeli. İç boşluğun korunmasını doğrula. Sunucu tarafını da kontrol et ve değişen dosyaları birleştirmeden önce oku."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Önce hatayı gösteren testi yaz. Yalnızca ad doğrulamasını düzelt. Yeni bağımlılık ekleme. Çalıştırdığın testleri ve çalıştıramadıklarını ayrı belirt."
+    },
+    "en": {
+      "title": "Fixing your first bug with Codex",
+      "lead": "Reproduce a whitespace bug in a form before requesting a small fix.",
+      "sections": [
+        [
+          "Define expected behaviour",
+          "A contact form accepts a name made only of spaces. Show Codex the validation logic and ask for an explanation first. Keep customer records, environment files and credentials private. Work on a separate branch."
+        ],
+        [
+          "Test three inputs",
+          "Reject empty and whitespace-only strings. Accept “ Ayşe Nur ” after trimming both ends while keeping the internal space. Check server-side behaviour too. Read the changes before merging."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Write a failing test first. Fix only name validation and add no dependencies. Separate tests you ran from those you could not run."
+    },
+    "cover": "/covers/openai-codex-nedir-codex-ile-kod-yazma-rehberi-prompt-ornekleri.webp"
+  },
+  {
+    "slug": "gemini-lyria-3-nedir-ai-muzik-uretimi",
+    "enSlug": "old",
+    "tools": [
+      "suno",
+      "udio"
+    ],
+    "tr": {
+      "title": "Gemini ve Lyria ile müzik fikrini tarif etme",
+      "lead": "Bir podcast açılışı için tempo, enstrüman ve bitişi tarif eden kısa bir müzik notu oluştur.",
+      "sections": [
+        [
+          "Sürümden önce ihtiyacı belirle",
+          "Lyria, Google’ın müzik üretimi çalışmalarındaki model ailesidir. Gemini hesabındaki seçenekleri ayrıca kontrol et. Konuşma ile başlayan bir programda yoğun melodi sunucunun sesini örtebilir. İlk denemede vokalsiz ve az enstrümanlı bir giriş tarif et."
+        ],
+        [
+          "Aynı kaydın üzerinde dinle",
+          "İki taslağı aynı konuşma kaydının altına eşit ses düzeyinde yerleştir. İlk kelime anlaşılmıyorsa müziği azalt veya giriş vuruşunu erkene al. Telefon hoparlöründe tekrar dinle. Yayımdan önce kullanım hakkını ve gerekiyorsa açıklama yükümlülüğünü kontrol et."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Akustik piyano ve yumuşak vurmalılarla kısa bir açılış yaz. Vokal olmasın. Sunucu konuşmaya başladığında melodi sadeleşsin ve son nota doğal biçimde sönsün."
+    },
+    "en": {
+      "title": "Describing a music idea for Gemini and Lyria",
+      "lead": "Write a brief for a podcast intro with tempo, instruments and ending.",
+      "sections": [
+        [
+          "Define the brief first",
+          "Lyria is a family of music generation models from Google. Check the options in your Gemini account. A busy melody may compete with speech. Request a sparse instrumental opening for your first attempt."
+        ],
+        [
+          "Listen under the same recording",
+          "Place two drafts under the same spoken recording at matching levels. If the first word disappears, reduce the music or move its opening beat earlier. Listen on a phone and check licensing and disclosure terms before release."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Write a short acoustic piano intro with soft percussion and no vocals. Thin out the melody as the host starts speaking and let the final note fade naturally."
+    },
+    "cover": "/covers/gemini-lyria-3-nedir-ai-muzik-uretimi.webp"
+  },
+  {
+    "slug": "2026-yapay-zeka-nedir-ai-araclari-ve-para-kazanma-rehberi",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt",
+      "canva",
+      "deepl"
+    ],
+    "tr": {
+      "title": "Yapay zekâ araçlarıyla ilk hizmet paketini hazırlama",
+      "lead": "Küçük bir işletme için ürün açıklaması hazırlarken teslim kapsamını ve maliyeti hesapla.",
+      "sections": [
+        [
+          "Teslim edilecek işi sınırla",
+          "Örnek paket, beş ürün için kısa açıklama ve bir düzeltme turu içersin. Satıcıdan malzeme, ölçü ve bakım bilgisini yazılı al. Bir metin aracıyla taslak çıkar, çeviriyi ikinci aşamaya bırak. Görsel tasarım pakete dahilse boyutları baştan yaz."
+        ],
+        [
+          "Harcanan süreyi kaydet",
+          "Hazırlık 20, yazım 40, kontrol 30 dakika sürüyorsa toplam süre 90 dakikadır. Kendi saatlik hedefini 1,5 ile çarp ve doğrudan masrafları ekle. İkinci dil veya ek düzeltme için nasıl ücretlendirme yapacağını müşteriyle netleştir."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Bir deneme ürünü seç. Kaynaktaki her özelliğin son metinde karşılığını işaretle. Kanıtı olmayan kalite ve dayanıklılık iddialarını çıkar."
+    },
+    "en": {
+      "title": "Designing your first AI-assisted service",
+      "lead": "Scope and price product copy for a small shop.",
+      "sections": [
+        [
+          "Bound the deliverable",
+          "Offer short descriptions for five products and one revision. Get written material, size and care details from the seller. Draft the copy first and plan translation separately. Specify dimensions for any graphics."
+        ],
+        [
+          "Track actual labour",
+          "Twenty minutes of preparation, forty of writing and thirty of checks total ninety minutes. Multiply your hourly target by 1.5 and add direct expenses. Agree on the cost of extra revisions or languages."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Choose one sample product. Trace each feature back to the source and remove unsupported quality or durability claims."
+    },
+    "cover": "/covers/2026-yapay-zeka-nedir-ai-araclari-ve-para-kazanma-rehberi.webp"
+  },
+  {
+    "slug": "2026-yapay-zeka-rehberi-ajanlar-ve-yeni-internet-ekonomisi",
+    "enSlug": "old",
+    "tools": [
+      "deepseek",
+      "n8n",
+      "make"
+    ],
+    "tr": {
+      "title": "Yapay zekâ ajanı nedir? Bir destek talebinin yolculuğu",
+      "lead": "Bir dil modeliyle çok adımlı bir iş akışının hangi noktada ayrıldığını incele.",
+      "sections": [
+        [
+          "Kararı ve işlemi ayır",
+          "“Kargom nerede?” mesajını bir dil modeli sınıflandırabilir. Sipariş durumunu öğrenmek için ise yetkili bir kayıt sorgusu gerekir. Ajan, izin verilen adımlar arasından uygun olanı seçebilir. Sabit bir akışta aynı karar önceden yazılmış bir kuralla verilir."
+        ],
+        [
+          "Hatalı eşleşmeyi durdur",
+          "DeepSeek gibi bir modeli sınıflandırma adımında değerlendirirken n8n veya Make üzerinde örnek kayıtlarla akışı tasarlayabilirsin. Aynı soyada ait iki sipariş varsa otomatik yanıtı kes. Kimlik doğrulanmadan adres veya sipariş bilgisi gösterme."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Üç durum dene. Tek kayıt, iki kayıt ve kayıt yok. Her durumda hangi adımın otomatik ilerlediğini ve hangisinin görevliye aktarıldığını yaz."
+    },
+    "en": {
+      "title": "What is an AI agent? Following a support ticket",
+      "lead": "Follow the point where a language model becomes part of a multi-step workflow.",
+      "sections": [
+        [
+          "Separate decisions from actions",
+          "A language model can classify “Where is my parcel?” Looking up a shipment requires an authorised record query. An agent can choose among permitted steps. A fixed workflow makes that decision using a predefined rule."
+        ],
+        [
+          "Stop uncertain matches",
+          "A model such as DeepSeek can be evaluated for classification while you sketch the workflow in n8n or Make. Test with dummy records. Stop when two orders match a surname and disclose no details before identity checks."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Try one match, two matches and no match. Document which steps proceed automatically and which go to a person."
+    },
+    "cover": "/covers/2026-yapay-zeka-rehberi-ajanlar-ve-yeni-internet-ekonomisi.webp"
+  },
+  {
+    "slug": "yapay-zeka-ajanlari-ile-otonom-is-kurma-rehberi-2026",
+    "enSlug": "old",
+    "tools": [
+      "n8n",
+      "zapier",
+      "typeform"
+    ],
+    "tr": {
+      "title": "Tek kişilik mağazada sipariş otomasyonu nasıl kurulur?",
+      "lead": "Bir sipariş iki kez geldiğinde ikinci kez işleme alınmasını önleyen bir düzen kur.",
+      "sections": [
+        [
+          "Kaydı benzersiz hale getir",
+          "Her siparişe satış kanalını ve değişmeyen sipariş numarasını birlikte taşıyan bir anahtar ver. Formdan gelen ikinci mesajın anahtarı aynıysa yeni fatura hazırlamadan mevcut kaydı bul. Aynı müşteri iki ayrı sipariş verebileceği için e-posta adresini tek başına kullanma."
+        ],
+        [
+          "Yarım kalan işi kurtar",
+          "Ödeme kontrolü tamamlandıktan sonra bildirim gönderilemediyse yalnızca bildirimi yeniden dene. Kayda son başarılı adımı yaz. Stok uyuşmazlığını ve iade kararını insana bırak. Akışı gerçek mağazaya bağlamadan önce sahte siparişlerle dene."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "A-42 siparişini iki kez, A-43 siparişini bir kez gönder. Son tabloda iki benzersiz kayıt ve her biri için tek işlem geçmişi olmalı."
+    },
+    "en": {
+      "title": "Building order automation for a solo shop",
+      "lead": "Design a workflow that can safely receive the same order twice.",
+      "sections": [
+        [
+          "Give each order an identity",
+          "Use the sales channel and stable order number together as a key. If a form sends the same key again, locate the existing order before invoicing. One customer may place multiple orders, so an email alone is insufficient."
+        ],
+        [
+          "Recover interrupted work",
+          "If a notification fails after payment verification, retry only the notification. Record the last completed step. Escalate inventory conflicts and refunds. Test with fictional orders before connecting a shop."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Send A-42 twice and A-43 once. Expect two unique records, each with one processing history."
+    },
+    "cover": "/covers/yapay-zeka-ajanlari-ile-otonom-is-kurma-rehberi-2026.webp"
+  },
+  {
+    "slug": "yapay-zeka-muzik-rehberi-suno-vs-udio-telif-haklari-2026",
+    "enSlug": "old",
+    "tools": [
+      "suno",
+      "udio"
+    ],
+    "tr": {
+      "title": "Suno ve Udio ile üretilen müzikte kullanım hakları",
+      "lead": "Bir şarkıyı reklamda kullanmadan önce üretim koşullarını ve katkı sahiplerini incele.",
+      "sections": [
+        [
+          "Planı üretim günüyle eşleştir",
+          "Suno ve Udio’da bir parça üretirken o gün geçerli olan abonelik türünü ve koşulların kopyasını sakla. Sonradan ücretli plana geçmenin eski kayıtları otomatik olarak kapsadığını varsayma. İndirme, müşteri projesinde kullanım ve yeniden dağıtım maddelerini ayrı kontrol et."
+        ],
+        [
+          "Hak zincirini incele",
+          "Modelin kullanım koşulları yüklediğin melodinin veya vokalin izinlerini tek başına çözmez. Beste, söz, ses kaydı ve kişisel ses benzerliği için ayrı dayanak bul. Bir müşteriye münhasır hak sözü vermeden önce belirsiz noktaları yazılı olarak netleştir."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Her parça için üretim tarihi, plan, kaynak ses, izin kapsamı ve belge bağlantısı ekle. Belirsiz kalan bir kullanım varsa yayın kararını ertele."
+    },
+    "en": {
+      "title": "Checking music rights for Suno and Udio",
+      "lead": "Review generation terms and contributors before using a song in an advert.",
+      "sections": [
+        [
+          "Match the plan to the creation date",
+          "Save your plan and applicable terms when generating a track. Avoid assuming a later upgrade covers older recordings. Check download, client use and redistribution separately for Suno and Udio."
+        ],
+        [
+          "Trace each contribution",
+          "Model terms do not clear uploaded melodies or vocals. Check the composition, lyrics, recording and voice likeness separately. Resolve ambiguities in writing before promising exclusivity to a client."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Record date, plan, source audio, permitted use and evidence for each track. Pause publication if any intended use remains unclear."
+    },
+    "cover": "/covers/yapay-zeka-muzik-rehberi-suno-vs-udio-telif-haklari-2026.webp"
+  },
+  {
+    "slug": "en-iyi-yapay-zeka-video-olusturma-araclari-2026",
+    "enSlug": "old",
+    "tools": [
+      "runway",
+      "pika",
+      "luma-dream-machine"
+    ],
+    "tr": {
+      "title": "Yapay zekâ video araçlarını aynı çekimle karşılaştırma",
+      "lead": "Runway, Pika ve Luma Dream Machine için aynı sahneyi tarif ederek tutarlılığı ölç.",
+      "sections": [
+        [
+          "Deneyi sabitle",
+          "Bir bisikletin sabit kamera önünden geçmesini iste. Mümkünse aynı başlangıç görselini, oranı ve hedef süreyi kullan. Bir araç bu ayarı sunmuyorsa tabloda belirt. Her denemenin süresini, tükettiği krediyi ve kullanılabilir saniye sayısını kaydet."
+        ],
+        [
+          "Kareleri tek tek değerlendir",
+          "İlk, orta ve son karelerde tekerleklerin şekline, pedal hareketine ve gölge yönüne bak. Beş saniyelik iki denemeden yalnızca üç saniye kullanılabiliyorsa maliyeti o üç saniyeye böl. Filigran ve dışa aktarma koşullarını ayrıca kontrol et."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Sarı bir bisiklet soldan sağa düz bir yolda ilerliyor. Kamera sabit, arka planda açık renkli bir duvar var. Tek çekim, kesme yok."
+    },
+    "en": {
+      "title": "Comparing AI video tools with a single shot",
+      "lead": "Measure consistency with the same scene in Runway, Pika and Luma Dream Machine.",
+      "sections": [
+        [
+          "Set up a fair test",
+          "Ask for a bicycle crossing a fixed camera. Match the starting image, aspect ratio and duration where possible. Note settings that are unavailable. Record elapsed time, credits and usable seconds for each attempt."
+        ],
+        [
+          "Review individual frames",
+          "Inspect wheel shape, pedal motion and shadows at the beginning, middle and end. If two five-second trials yield three usable seconds, divide total cost by three. Check watermark and export conditions separately."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "A yellow bicycle crosses a level road from left to right against a pale wall. Fixed camera, one continuous shot, no cuts."
+    },
+    "cover": "/covers/en-iyi-yapay-zeka-video-olusturma-araclari-2026.webp"
+  },
+  {
+    "slug": "google-gemini-3-ile-is-akisi-otomatiklestirme-rehberi-2026",
+    "enSlug": "old",
+    "tools": [
+      "google-gemini",
+      "make",
+      "zapier"
+    ],
+    "tr": {
+      "title": "Gemini ile haftalık iş planı hazırlama ve takvim kontrolü",
+      "lead": "Görev listesini gerçekçi zaman aralıklarına yerleştirirken çakışmaları yakala.",
+      "sections": [
+        [
+          "Kapasiteyi önce hesapla",
+          "09.00 ile 12.00 arasında 180 dakikan var. Bu aralıkta 45 dakika toplantı ve 15 dakika mola varsa geriye 120 dakika kalır. Gemini’ye sabit saatleri, görev sürelerini ve öncelikleri yaz. Sığmayan işleri ayrı göstermesini iste."
+        ],
+        [
+          "Takvime geçmeden önce kontrol et",
+          "Toplantı 10.00’da başlıyorsa ilk boşluk yalnızca 60 dakikadır. Bölünemeyen 90 dakikalık işi bu boşluğa yerleştirme. Takvim bağlantısı kullanıyorsan saat dilimini, katılımcıları ve bildirimleri kontrol et. İlk denemeyi kişisel bir test takviminde yap."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "09.00–12.00 arasına 10.00–10.45 toplantısını ve 11.15–11.30 molasını yerleştir. Kesintisiz 90 dakika gerektiren rapor için uygun boşluk olup olmadığını açıkla."
+    },
+    "en": {
+      "title": "Planning a week with Gemini and checking the calendar",
+      "lead": "Fit tasks into realistic time slots and catch conflicts.",
+      "sections": [
+        [
+          "Calculate capacity first",
+          "A 9 am to noon window holds 180 minutes. A 45-minute meeting and a 15-minute break leave 120 minutes. Give Gemini fixed times, task lengths and priorities. Ask for an overflow list."
+        ],
+        [
+          "Check before scheduling",
+          "A 10 am meeting leaves just one hour beforehand. A continuous 90-minute task cannot fit there. Check time zones, participants and notifications if connecting a calendar. Start with a private test calendar."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Block 10:00–10:45 and 11:15–11:30 in a 09:00–12:00 window. Explain whether a report needing 90 uninterrupted minutes can fit."
+    },
+    "cover": "/covers/google-gemini-3-ile-is-akisi-otomatiklestirme-rehberi-2026.webp"
+  },
+  {
+    "slug": "en-iyi-ucretsiz-yapay-zeka-alternatifleri-2026",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt",
+      "claude",
+      "elicit",
+      "researchrabbit",
+      "semantic-scholar",
+      "v0",
+      "bolt"
+    ],
+    "tr": {
+      "title": "Ücretsiz planı olan 7 yapay zekâ aracı için seçim rehberi",
+      "lead": "Kısa bir görevle başla ve ücretsiz kullanım hakkının işin tamamına yetip yetmediğini değerlendir.",
+      "sections": [
+        [
+          "Yedi seçeneği üç gruba ayır",
+          "Metin düzenlemek için ChatGPT ve Claude’la aynı kısa paragrafı dene. Bilimsel arama için Semantic Scholar ve Elicit’e bak. ResearchRabbit ile ilişkili yayınların bağlantılarını incele. Bir web prototipi için v0 ve Bolt’a aynı taslağı ver. Planların güncel durumunu sağlayıcıdan doğrula."
+        ],
+        [
+          "Ücretsiz hakkı sona kadar sına",
+          "İlk çıktının ardından bir düzeltme iste ve sonucu dışarı almayı dene. Üretim ücretsiz olsa bile dışa aktarma veya paylaşım farklı koşullara bağlı olabilir. Kart isteyen bir denemede yenileme tarihi ve iptal koşullarını okumadan işlem yapma."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Her araç için ilk çıktı, düzeltme, indirme ve tekrar kullanım adımlarını işaretle. Ücret istenen ilk adımı kaydet."
+    },
+    "en": {
+      "title": "A selection guide to seven AI tools with free options",
+      "lead": "Start with a small task to check whether a free allowance covers the entire job.",
+      "sections": [
+        [
+          "Group the seven options",
+          "Edit the same short passage in ChatGPT and Claude. Try Semantic Scholar and Elicit for scientific search, then ResearchRabbit for related work. Give v0 and Bolt an identical prototype brief. Verify current plan availability with each provider."
+        ],
+        [
+          "Test the full task",
+          "Ask for one revision and try exporting the result. Creation, export and sharing may follow different terms. Check renewal dates and cancellation rules before accepting a trial that requires payment details."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Check initial output, revision, download and reuse for each tool. Record the first step that asks for payment."
+    },
+    "cover": "/covers/en-iyi-ucretsiz-yapay-zeka-alternatifleri-2026.webp"
+  },
+  {
+    "slug": "prompt-muhendisligi-oldu-mu-2026-analizi",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt",
+      "claude"
+    ],
+    "tr": {
+      "title": "Prompt mühendisliği hâlâ gerekli mi? İki komutla dene",
+      "lead": "Aynı isteğin kısa ve örnekli sürümlerini karşılaştırarak hangi bilginin sonuca katkı yaptığını bul.",
+      "sections": [
+        [
+          "İlk yanıtı sakla",
+          "Bir modelden üç müşteri mesajını sınıflandırmasını iste. Etiket vermeden aldığı kararları kaydet. İkinci denemede teslimat, iade ve diğer etiketlerini tanımla. “Kargo geç geldi, geri göndereceğim” gibi iki anlama gelen örnekte hangi etiketin öncelikli olduğunu söyle."
+        ],
+        [
+          "Görmediği mesajlarla doğrula",
+          "Komutu hazırlarken kullanmadığın beş mesaj seç. Önce kendin etiketle. İki komutun kaç mesajda seninle aynı sonuca ulaştığını hesapla. Eklediğin örnek yalnızca tek bir mesajı düzeltiyor ama diğerlerini bozuyorsa kuralı daralt."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "İade isteği açıksa iade etiketini seç. Yalnızca gecikme anlatılıyorsa teslimat yaz. Kararsız kaldığında diğer etiketini kullan ve gerekçeyi tek cümlede belirt."
+    },
+    "en": {
+      "title": "Does prompt engineering still matter? A two-prompt test",
+      "lead": "Compare a short instruction with an example-led version to see what changes.",
+      "sections": [
+        [
+          "Keep a baseline",
+          "Ask a model to classify three customer messages without predefined labels. Record the result. Then define delivery, return and other. Tell it which label takes priority for “It arrived late and I want to send it back”."
+        ],
+        [
+          "Validate with unseen messages",
+          "Choose five fresh messages and label them yourself. Count agreements for each prompt. If an example fixes one case while breaking others, narrow the rule and test again."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Prioritise explicit returns. Label delays alone as delivery. When uncertain, select other and give a one-sentence reason."
+    },
+    "cover": "/covers/prompt-muhendisligi-oldu-mu-2026-analizi.webp"
+  },
+  {
+    "slug": "deepseek-vs-chatgpt-yazilim-ve-veri-analizi-karsilastirmasi",
+    "enSlug": "old",
+    "tools": [
+      "deepseek",
+      "chatgpt"
+    ],
+    "tr": {
+      "title": "DeepSeek ve ChatGPT karşılaştırması için küçük bir veri testi",
+      "lead": "Eksik değer ve sıfır arasındaki farkı koruyan bir hesaplama testi uygula.",
+      "sections": [
+        [
+          "Doğru sonucu önceden bul",
+          "Dört günlük satış miktarı 12, 0, eksik ve 18 olsun. Kayıtlı üç günün ortalaması 10’dur. Eksik günü sıfır sayarsan 7,5 çıkar. Gerçek sıfırı da atarsan sonuç 15 olur. Bu üç sonuç, veri temizleme kuralının neden açık yazılması gerektiğini gösterir."
+        ],
+        [
+          "Kodu sınır durumlarıyla dene",
+          "İki araçtan da aynı kurala göre bir fonksiyon iste. Tamamı eksik olan bir seri için tanımsız sonuç, yalnızca sıfırlardan oluşan bir seri için sıfır bekle. Üretilen kodu okuyup yalıtılmış bir deneme ortamında çalıştır. Gerçek müşteri verisi kullanma."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "[12, 0, null, 18] dizisinde yalnızca null değerlerini çıkar. Toplamı, kullanılan eleman sayısını ve ortalamayı ayrı göster. Boş dizi için davranışı tanımla."
+    },
+    "en": {
+      "title": "A small data exercise for comparing DeepSeek and ChatGPT",
+      "lead": "Use a calculation that distinguishes a missing value from zero.",
+      "sections": [
+        [
+          "Calculate the expected answer",
+          "Four days of sales are 12, 0, missing and 18. The mean of three recorded days is 10. Treating missing as zero gives 7.5. Dropping the real zero gives 15. The difference illustrates why the cleaning rule matters."
+        ],
+        [
+          "Check edge cases",
+          "Ask both tools for a function using the same rule. Expect an undefined mean for all missing values and zero for all zeros. Review the code before running it in an isolated test environment with fictional data."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Exclude only null from [12, 0, null, 18]. Show sum, count and mean separately. Define behaviour for empty input."
+    },
+    "cover": "/covers/deepseek-vs-chatgpt-yazilim-ve-veri-analizi-karsilastirmasi.webp"
+  },
+  {
+    "slug": "is-yukunuzu-azaltacak-5-yapay-zeka-araci-2026",
+    "enSlug": "old",
+    "tools": [
+      "whisper",
+      "chatgpt",
+      "deepl",
+      "canva",
+      "zapier"
+    ],
+    "tr": {
+      "title": "Haftalık iş yükünü ölçmek için beş araçlık deneme",
+      "lead": "Bir toplantıdan takip notuna kadar geçen gerçek süreyi ölçerek hangi aşamayı iyileştireceğini seç.",
+      "sections": [
+        [
+          "Her araca tek görev ver",
+          "İzinli bir ses kaydında Whisper ile metne dönüştürmeyi, ChatGPT ile görev taslağını, DeepL ile çeviriyi, Canva ile tek sayfalık özeti ve Zapier ile takip hatırlatıcısını dene. Her aşama gerekli olmayabilir. Örneğin tüm ekip aynı dili kullanıyorsa çeviriyi çıkar."
+        ],
+        [
+          "Net süreyi karşılaştır",
+          "Elle yaptığın iş 40 dakika sürerken araçla üretim 12, düzenleme 16 ve kontrol 8 dakika sürüyorsa toplam 36 dakikadır. Dört dakikalık farkın kurulum ve abonelik maliyetine değip değmeyeceğini aylık tekrar sayısına göre değerlendir."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Bir hafta boyunca iş, elle süre, hazırlık, araç süresi, son kontrol ve hata sayısını kaydet. En fazla düzeltme gerektiren aşamayı incele."
+    },
+    "en": {
+      "title": "A five-tool experiment for measuring weekly workload",
+      "lead": "Measure the actual time from meeting to follow-up to identify what to improve.",
+      "sections": [
+        [
+          "Assign one job to each tool",
+          "Try Whisper for a permitted recording, ChatGPT for action items, DeepL for translation, Canva for a one-page summary and Zapier for a reminder. Skip unnecessary stages such as translation for a single-language team."
+        ],
+        [
+          "Compare net time",
+          "A 40-minute manual task might take 12 minutes to generate, 16 to edit and eight to check. The total is 36 minutes. Multiply the four minutes saved by monthly frequency before justifying setup or subscription costs."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Log the task, manual time, preparation, tool time, review and mistakes for a week. Inspect the stage that needs the most corrections."
+    },
+    "cover": "/covers/is-yukunuzu-azaltacak-5-yapay-zeka-araci-2026.webp"
+  },
+  {
+    "slug": "yapay-zeka-ile-para-kazanma",
+    "enSlug": "old",
+    "tools": [
+      "canva",
+      "photoroom",
+      "chatgpt"
+    ],
+    "tr": {
+      "title": "Yapay zekâ ile gelir fikrini ilk müşteriyle sınamak",
+      "lead": "Bir ürün görseli hizmetini para harcamadan önce nasıl sınayabileceğini örnek bir pilotla gör.",
+      "sections": [
+        [
+          "Sorunu müşterinin dilinde yaz",
+          "Bir mağazaya son on ürününü yüklerken en çok hangi aşamada zaman kaybettiğini sor. Sorun fotoğraf ölçüleriyse kendi çektiğin bir ürünle üç farklı boyutta örnek hazırla. Müşterinin fotoğrafını kullanmadan önce izin al. Düzenlenmiş görsel gerçek ürünle eşleşmeli."
+        ],
+        [
+          "Ödeme isteğini somutlaştır",
+          "Bir örneği gösterdikten sonra beş fotoğraflık iş için teslim tarihi, ücret ve düzeltme sayısını bildir. Övgü alan bir örnekle ücretli siparişi ayrı değerlendir. Sipariş çıkmazsa fiyatın mı, işin kapsamının mı yoksa ihtiyacın mı sorun olduğunu sor."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Deneme teklifine girdi dosyaları, teslim boyutları, son tarih, ücret, revizyon sınırı ve görselleri silme tarihini ekle."
+    },
+    "en": {
+      "title": "Testing an AI service idea with a first customer",
+      "lead": "Test a product image service with a small pilot before spending money.",
+      "sections": [
+        [
+          "Use the customer’s language",
+          "Ask a shop where it lost time uploading its last ten items. If resizing is the problem, prepare three sizes of your own product photo. Get permission before using customer images. Preserve the real product."
+        ],
+        [
+          "Make the offer specific",
+          "Show one example, then quote a deadline, fee and revisions for five images. Track compliments and paid orders separately. If the customer declines, ask whether scope, price or lack of need drove the decision."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Include input files, output sizes, deadline, fee, revision limit and deletion date in the pilot offer."
+    },
+    "cover": "/covers/yapay-zeka-ile-para-kazanma.webp"
+  },
+  {
+    "slug": "yeni-nesil-yapay-zeka-gemini",
+    "enSlug": "old",
+    "tools": [
+      "google-gemini"
+    ],
+    "tr": {
+      "title": "Gemini ile bir konuyu öğrenmek için soru zinciri kurma",
+      "lead": "Kısa bir açıklamayı örnek, karşı örnek ve kendi kendine sınama adımlarıyla derinleştir.",
+      "sections": [
+        [
+          "Bir kavram çifti seç",
+          "Örneğin ortalama ile medyanı karıştırıyorsan Gemini’den önce üç sayılı bir örnek iste. 2, 3 ve 4 dizisinde ikisi de 3 olur. En büyük sayıyı 40 yapınca ortalama 15’e yükselir, medyan 3 kalır. Farkın nedenini kendi sözcüklerinle açıklamaya çalış."
+        ],
+        [
+          "Yeni bir örneği yardım almadan çöz",
+          "Aynı kavramı bu kez beş sayıda dene. Önce sayıların sırasını değiştir, ardından küçükten büyüğe diz. Çözümü asistana göstermeden hesapla. Yanıtlar uyuşmadığında hangi işlemde ayrıldığınızı bul ve bir hesap makinesiyle kontrol et."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Bana tek bir uç değer içeren beş sayılık bir soru hazırla. Yanıtımı bekle. Yanlışsa yalnızca hatalı adım için ipucu ver."
+    },
+    "en": {
+      "title": "Learning with Gemini through a sequence of questions",
+      "lead": "Build on a short explanation using examples, counterexamples and a self-test.",
+      "sections": [
+        [
+          "Choose two related concepts",
+          "If mean and median are confusing, ask Gemini for a three-number example. In 2, 3 and 4 both equal 3. Replace 4 with 40 and the mean rises to 15 while the median stays 3. Explain the difference in your own words."
+        ],
+        [
+          "Solve a fresh example unaided",
+          "Try the same idea with five numbers. Shuffle them and then sort them. Calculate independently before showing the assistant your solution. If answers differ, locate the first disagreement and verify it with a calculator."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Write a five-number problem with one outlier. Wait for my answer. If I am wrong, give a hint only for the mistaken step."
+    },
+    "cover": "/covers/yeni-nesil-yapay-zeka-gemini.webp"
+  },
+  {
+    "slug": "yapay-zeka-nedir",
+    "enSlug": "old",
+    "tools": [
+      "chatgpt",
+      "adobe-firefly",
+      "whisper"
+    ],
+    "tr": {
+      "title": "Yapay zekâ nedir? Günlük hayattan üç örnek",
+      "lead": "Bir mesajı ayırmak, sesi yazıya dökmek ve yeni bir görsel oluşturmak farklı görevlerdir.",
+      "sections": [
+        [
+          "Tahmin nasıl işe dönüşür?",
+          "Bir istenmeyen posta filtresi mesajı sınıflandırır. Whisper gibi bir konuşma tanıma aracı ses kaydına karşılık gelen kelimeleri tahmin eder. Firefly gibi bir görsel üretim aracı ise tariften yeni bir görüntü oluşturabilir. Her görevde başarıyı ölçme şekli değişir."
+        ],
+        [
+          "Hata maliyeti hangi kontrolü gerektirir?",
+          "Yanlış sınıflandırılan bir iş başvurusu gözden kaçabilir. Hatalı yazılan bir rakam toplantı notunun anlamını değiştirebilir. Üretilen bir afişteki tarih ise okunaksız olabilir. Bu nedenle önemli mesajları, sayıları ve görseldeki yazıyı özgün kaynaktan kontrol et."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Bugün kullandığın bir uygulamayı seç. Girdisini, beklenen çıktıyı ve en pahalı hatayı yaz. Hatayı yakalayacak tek bir kontrol tasarla."
+    },
+    "en": {
+      "title": "What is artificial intelligence? Three everyday examples",
+      "lead": "Sorting messages, transcribing speech and creating pictures involve different tasks.",
+      "sections": [
+        [
+          "How a prediction becomes useful",
+          "A spam filter classifies a message. A speech recognition tool such as Whisper estimates the words in a recording. An image generator such as Firefly can produce a new picture from a description. Each task needs a different measure of success."
+        ],
+        [
+          "How costly is a mistake?",
+          "A misplaced job application might be missed. One incorrect number can change meeting notes. A generated poster may have an unreadable date. Compare critical messages, numbers and printed text against original sources."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Choose an app you used today. Describe the input, intended output and most costly mistake. Design one check to catch it."
+    },
+    "cover": "/covers/yapay-zeka-nedir.webp"
+  },
+  {
+    "slug": "en-iyi-gorsel-olusturucular",
+    "enSlug": "old",
+    "tools": [
+      "adobe-firefly",
+      "leonardo-ai",
+      "ideogram",
+      "stable-diffusion"
+    ],
+    "tr": {
+      "title": "Görsel üreten yapay zekâ araçlarıyla afiş hazırlama",
+      "lead": "Okunabilir bir afiş için görsel üretimini tipografi ve son baskı kontrolünden ayır.",
+      "sections": [
+        [
+          "Boş alanı tarif et",
+          "Firefly, Leonardo AI ve Ideogram’da aynı dikey afiş tarifini dene. Başlık için üst üçte birin sakin kalmasını, önemli nesnenin alt sağda yer almasını iste. Arka planı yazısız üret. Böylece etkinlik tarihi değiştiğinde görselin tamamını yenilemen gerekmez."
+        ],
+        [
+          "Son boyutta kontrol et",
+          "Başlık, tarih ve mekânı ayrı katmanlarda ekle. Telefonda küçük önizlemeye bak ve basılacaksa gerçek ölçekte bir bölümünü deneme olarak yazdır. Yazı zeminde kayboluyorsa kontrastı artır. Üretim koşullarını ve kullanılan marka izinlerini kontrol et."
+        ],
+        [
+          "Stable Diffusion ile aynı sahneyi dene",
+          "Aşağıdaki Stable Diffusion bağlantısından komut oluşturucuyu aç. Konuyu sabit tutup bir yakın plan ve bir geniş açı komutu kopyala. Her iki çıktıda da ürünün kenarlarının, renginin ve arka planla ayrımının ne kadar iyi korunduğuna bak."
+        ]
+      ],
+      "label": "Uygulama",
+      "example": "Dikey bilim etkinliği afişi için koyu lacivert zemin, sağ altta ışıklı cam prizma, üst bölümde sakin boşluk. Harf, sayı veya logo ekleme."
+    },
+    "en": {
+      "title": "Making a poster with AI image generators",
+      "lead": "Keep image generation separate from typography and final print checks for a readable poster.",
+      "sections": [
+        [
+          "Specify negative space",
+          "Try the same vertical poster brief in Firefly, Leonardo AI and Ideogram. Reserve a quiet upper third and place the main object at lower right. Generate a text-free background so a date change only requires editing a text layer."
+        ],
+        [
+          "Check at final size",
+          "Add title, date and venue on separate layers. Review a phone thumbnail and print a section at actual size if needed. Increase contrast when text blends into the background. Check usage terms and permissions for any marks."
+        ],
+        [
+          "Test the same scene with Stable Diffusion",
+          "Use the Stable Diffusion link below to open the prompt builder. Keep the subject fixed and copy a close-up and a wide-angle prompt. Compare the edges, colour and separation from the background in the two outputs."
+        ]
+      ],
+      "label": "Try it yourself",
+      "example": "Vertical science event background, deep navy with a luminous glass prism at lower right. Keep the top quiet. No letters, numbers or logos."
+    },
+    "cover": "/covers/en-iyi-gorsel-olusturucular.webp"
+  }
+]

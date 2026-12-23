@@ -1,0 +1,674 @@
+{
+  "activepieces": {
+    "path": "/official-icons/activepieces.png",
+    "sourcePage": "https://www.activepieces.com/",
+    "assetUrl": "https://www.activepieces.com/favicon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "adcreative": {
+    "path": "/official-icons/adcreative.png",
+    "sourcePage": "https://www.adcreative.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/661ce890f68a1d352ebbed35/66aa467aba9463ef88f4949d_256.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "adobe-firefly": {
+    "path": "/official-icons/adobe-firefly.png",
+    "sourcePage": "https://firefly.adobe.com/",
+    "assetUrl": "https://firefly.adobe.com/releases/71c410146707c90525acae65c4d6474907d1786e/assets/fi_touch_icon_180-BmBtoxt-.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "bardeen": {
+    "path": "/official-icons/bardeen.png",
+    "sourcePage": "https://www.bardeen.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/67a4e756231fbcd6386ec06a/68ef8291b04588fc181bb136_Bardeen-Webclip.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "beautiful-ai": {
+    "path": "/official-icons/beautiful-ai.png",
+    "sourcePage": "https://www.beautiful.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/59deb588800ae30001ec19c9/691b4ae4a724e6c686bfb035_BAI%20symbol%3Dfull%20color%20black.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "bolt": {
+    "path": "/official-icons/bolt.png",
+    "sourcePage": "https://bolt.new/",
+    "assetUrl": "https://bolt.new/static/apple-touch-icon.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "botpress": {
+    "path": "/official-icons/botpress.png",
+    "sourcePage": "https://botpress.com/",
+    "assetUrl": "https://cdn.prod.website-files.com/635c4eeb78332f7971255095/6a887680628e755606a2406b_bp-logo.jpg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "buffer": {
+    "path": "/official-icons/buffer.png",
+    "sourcePage": "https://buffer.com/ai-assistant",
+    "assetUrl": "https://buffer.com/icons/favicon-32x32.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "canva": {
+    "path": "/official-icons/canva.png",
+    "sourcePage": "https://www.canva.com/about/",
+    "assetUrl": "https://static.canva.com/static/images/favicon-1.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "capcut": {
+    "path": "/official-icons/capcut.png",
+    "sourcePage": "https://www.capcut.com/",
+    "assetUrl": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/common/images/lv_web-2.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "chatgpt": {
+    "path": "/official-icons/chatgpt.png",
+    "sourcePage": "https://openai.com/",
+    "assetUrl": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+    "kind": "provider-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "claude": {
+    "path": "/official-icons/claude.png",
+    "sourcePage": "https://claude.com/",
+    "assetUrl": "https://claude.com/icon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "claude-code": {
+    "path": "/official-icons/claude-code.png",
+    "sourcePage": "https://claude.com/product/claude-code",
+    "assetUrl": "https://claude.com/icon.svg",
+    "kind": "provider-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "clickup": {
+    "path": "/official-icons/clickup.png",
+    "sourcePage": "https://clickup.com/brain",
+    "assetUrl": "https://clickup.com/favicons/apple-touch-icon.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "clipdrop": {
+    "path": "/official-icons/clipdrop.png",
+    "sourcePage": "https://clipdrop.co/",
+    "assetUrl": "https://clipdrop.co/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "codex": {
+    "path": "/official-icons/codex.png",
+    "sourcePage": "https://openai.com/codex/",
+    "assetUrl": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+    "kind": "provider-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "comfyui": {
+    "path": "/official-icons/comfyui.png",
+    "sourcePage": "https://www.comfy.org/",
+    "assetUrl": "https://comfy.org/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "connected-papers": {
+    "path": "/official-icons/connected-papers.png",
+    "sourcePage": "https://www.connectedpapers.com/",
+    "assetUrl": "https://www.connectedpapers.com/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "consensus": {
+    "path": "/official-icons/consensus.png",
+    "sourcePage": "https://consensus.app/",
+    "assetUrl": "https://consensus.app/favicon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "copilot": {
+    "path": "/official-icons/copilot.png",
+    "sourcePage": "https://github.com/features/copilot",
+    "assetUrl": "https://github.githubassets.com/favicons/favicon.svg",
+    "kind": "provider-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "copy-ai": {
+    "path": "/official-icons/copy-ai.png",
+    "sourcePage": "https://www.copy.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/628288c5cd3e8411b90a36a4/6793eea6a090d6d2f4fa5570_favicon_256x256%20(2).png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "cursor": {
+    "path": "/official-icons/cursor.png",
+    "sourcePage": "https://cursor.com/",
+    "assetUrl": "https://cursor.com/marketing-static/favicon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "dall-e": {
+    "path": "/official-icons/dall-e.png",
+    "sourcePage": "https://openai.com/index/dall-e-3/",
+    "assetUrl": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+    "kind": "provider-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "decktopus": {
+    "path": "/official-icons/decktopus.png",
+    "sourcePage": "https://www.decktopus.com/",
+    "assetUrl": "https://framerusercontent.com/images/8Ctw6L5oMPhLxSVXKmZUCcbzcg.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "deepl": {
+    "path": "/official-icons/deepl.png",
+    "sourcePage": "https://www.deepl.com/en/translator",
+    "assetUrl": "https://www.deepl.com/apple-icon?ed95cb9948e32ca1",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "deepseek": {
+    "path": "/official-icons/deepseek.png",
+    "sourcePage": "https://www.deepseek.com/",
+    "assetUrl": "https://www.deepseek.com/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "descript": {
+    "path": "/official-icons/descript.png",
+    "sourcePage": "https://www.descript.com/",
+    "assetUrl": "https://static-cdn.descript.com/web/icons/favicon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "dify": {
+    "path": "/official-icons/dify.png",
+    "sourcePage": "https://dify.ai/",
+    "assetUrl": "https://dify.ai/favicon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "elevenlabs": {
+    "path": "/official-icons/elevenlabs.png",
+    "sourcePage": "https://elevenlabs.io/",
+    "assetUrl": "https://elevenlabs.io/apple-icon.png?6592732ab34b1d42",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "elicit": {
+    "path": "/official-icons/elicit.png",
+    "sourcePage": "https://elicit.com/",
+    "assetUrl": "https://framerusercontent.com/images/GWXKVhGBLC34aTLlmLIMsRVb4.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "fireflies": {
+    "path": "/official-icons/fireflies.png",
+    "sourcePage": "https://fireflies.ai/",
+    "assetUrl": "https://fireflies.ai/apple-icon.png?apple-icon.0zim7nfg3coaw.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "fliki": {
+    "path": "/official-icons/fliki.png",
+    "sourcePage": "https://fliki.ai/",
+    "assetUrl": "https://cdn.fliki.ai/public/favicon/apple-touch-icon.png?v=0.1",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "google-gemini": {
+    "path": "/official-icons/google-gemini.png",
+    "sourcePage": "https://gemini.google.com/",
+    "assetUrl": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "gptzero": {
+    "path": "/official-icons/gptzero.png",
+    "sourcePage": "https://gptzero.me/",
+    "assetUrl": "https://gptzero.me/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "grammarly": {
+    "path": "/official-icons/grammarly.png",
+    "sourcePage": "https://www.grammarly.com/",
+    "assetUrl": "https://static-web.grammarly.com/cms/master/public/favicon-32x32.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "grok": {
+    "path": "/official-icons/grok.png",
+    "sourcePage": "https://grok.com/",
+    "assetUrl": "https://grok.com/images/apple-touch-icon.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "heygen": {
+    "path": "/official-icons/heygen.png",
+    "sourcePage": "https://www.heygen.com/",
+    "assetUrl": "https://www.heygen.com/favicon.ico?favicon.2m321y0geyyfh.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "ideogram": {
+    "path": "/official-icons/ideogram.png",
+    "sourcePage": "https://ideogram.ai/",
+    "assetUrl": "https://ideogram.ai/favicon.svg?v=new-brand-20261020",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "invideo": {
+    "path": "/official-icons/invideo.png",
+    "sourcePage": "https://invideo.io/",
+    "assetUrl": "https://invideo.io/favicon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "jasper": {
+    "path": "/official-icons/jasper.png",
+    "sourcePage": "https://www.jasper.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/6807ee8d73c233fb82842313/681e121f9445a06741087852_Webclip.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "krea": {
+    "path": "/official-icons/krea.png",
+    "sourcePage": "https://www.krea.ai/",
+    "assetUrl": "https://www.krea.ai/favicon/favicon-192.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "krisp": {
+    "path": "/official-icons/krisp.png",
+    "sourcePage": "https://krisp.ai/",
+    "assetUrl": "https://krisp.ai/wp-content/uploads/2023/12/cropped-favicon-1-192x192.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "langflow": {
+    "path": "/official-icons/langflow.png",
+    "sourcePage": "https://www.langflow.org/",
+    "assetUrl": "https://www.langflow.org/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "leonardo-ai": {
+    "path": "/official-icons/leonardo-ai.png",
+    "sourcePage": "https://docs.leonardo.ai/",
+    "assetUrl": "https://docs.leonardo.ai/apple-touch-icon.png?v=cb7842410124",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "litmaps": {
+    "path": "/official-icons/litmaps.png",
+    "sourcePage": "https://www.litmaps.com/",
+    "assetUrl": "https://cdn.prod.website-files.com/6343739329c53451d4f4a69a/6387e1285e5c124dd7b95206_webclip.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "lovable": {
+    "path": "/official-icons/lovable.png",
+    "sourcePage": "https://lovable.dev/",
+    "assetUrl": "https://lovable.dev/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "luma-dream-machine": {
+    "path": "/official-icons/luma-dream-machine.png",
+    "sourcePage": "https://lumalabs.ai/",
+    "assetUrl": "https://lumalabs.ai/favicons/favicon-white.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "make": {
+    "path": "/official-icons/make.png",
+    "sourcePage": "https://help.make.com/",
+    "assetUrl": "https://cdn.images.archbee.com/oAyFj2GHlBeBVWF5OAir2/tc7eidumLSpPBQvwpAMR0_favn-1.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "midjourney": {
+    "path": "/official-icons/midjourney.png",
+    "sourcePage": "https://docs.midjourney.com/",
+    "assetUrl": "https://docs.midjourney.com/hc/theming_assets/01JMMWQ0W4N5SFX7GFX86WYYG2",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "mistral-le-chat": {
+    "path": "/official-icons/mistral-le-chat.png",
+    "sourcePage": "https://mistral.ai/products/le-chat",
+    "assetUrl": "https://mistral.ai/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "motion": {
+    "path": "/official-icons/motion.png",
+    "sourcePage": "https://www.usemotion.com/",
+    "assetUrl": "https://www.usemotion.com/favicon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "murf-ai": {
+    "path": "/official-icons/murf-ai.png",
+    "sourcePage": "https://murf.ai/",
+    "assetUrl": "https://murf.ai/public-assets/website/out/favicon.640w.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "n8n": {
+    "path": "/official-icons/n8n.png",
+    "sourcePage": "https://n8n.io/",
+    "assetUrl": "https://n8n.io/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "napkin": {
+    "path": "/official-icons/napkin.png",
+    "sourcePage": "https://www.napkin.ai/",
+    "assetUrl": "https://www.napkin.ai/apple-touch-icon.png?v=2",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "notebooklm": {
+    "path": "/official-icons/notebooklm.png",
+    "sourcePage": "https://support.google.com/gemininotebook/answer/16164461",
+    "assetUrl": "https://support.google.com/favicon.png",
+    "kind": "provider-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "notion-ai": {
+    "path": "/official-icons/notion-ai.png",
+    "sourcePage": "https://www.notion.com/product/ai",
+    "assetUrl": "https://www.notion.com/front-static/shared/logos/block-sticker-v3.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "ocoya": {
+    "path": "/official-icons/ocoya.png",
+    "sourcePage": "https://www.ocoya.com/",
+    "assetUrl": "https://www.ocoya.com/favicon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "opusclip": {
+    "path": "/official-icons/opusclip.png",
+    "sourcePage": "https://www.opus.pro/",
+    "assetUrl": "https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/6435197bfb1d6e486e04c37b_webclip.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "otter": {
+    "path": "/official-icons/otter.png",
+    "sourcePage": "https://otter.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e943a80919a98b5e9bf69_apple-icon.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "paperpal": {
+    "path": "/official-icons/paperpal.png",
+    "sourcePage": "https://paperpal.com/",
+    "assetUrl": "https://cdn.paperpal.com/assets/images/logo/favicon-32x32.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "perplexity": {
+    "path": "/official-icons/perplexity.png",
+    "sourcePage": "https://www.perplexity.ai/",
+    "assetUrl": "https://www.perplexity.ai/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "photoroom": {
+    "path": "/official-icons/photoroom.png",
+    "sourcePage": "https://www.photoroom.com/",
+    "assetUrl": "https://www.photoroom.com/favicons/apple-touch-icon.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "pictory": {
+    "path": "/official-icons/pictory.png",
+    "sourcePage": "https://pictory.ai/",
+    "assetUrl": "https://pictory.ai/wp-content/uploads/2022/03/cropped-Just-Octopus-with-oct-1.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "pika": {
+    "path": "/official-icons/pika.png",
+    "sourcePage": "https://pika.art/",
+    "assetUrl": "https://pika.art/apple-icon.png?apple-icon.1pc-f1mhs57mu.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "pipedream": {
+    "path": "/official-icons/pipedream.png",
+    "sourcePage": "https://pipedream.com/",
+    "assetUrl": "https://pipedream.com/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "pixlr": {
+    "path": "/official-icons/pixlr.png",
+    "sourcePage": "https://pixlr.com/",
+    "assetUrl": "https://pixlr.com/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "predis": {
+    "path": "/official-icons/predis.png",
+    "sourcePage": "https://predis.ai/",
+    "assetUrl": "https://predis.ai/assets/img/favicon.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "quillbot": {
+    "path": "/official-icons/quillbot.png",
+    "sourcePage": "https://help.quillbot.com/",
+    "assetUrl": "https://help.quillbot.com/hc/theming_assets/01KS5ERWKVW64Q17AY38MZRVR8",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "reclaim": {
+    "path": "/official-icons/reclaim.png",
+    "sourcePage": "https://reclaim.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/67859049c02d67b2cfcceebf/6ae219abc7fbd58a1a5effa8_reclaim%20dbx%20glyph.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "recraft": {
+    "path": "/official-icons/recraft.png",
+    "sourcePage": "https://www.recraft.ai/",
+    "assetUrl": "https://static.recraft.ai/apps/apple-icon.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "replit": {
+    "path": "/official-icons/replit.png",
+    "sourcePage": "https://docs.replit.com/",
+    "assetUrl": "https://docs.replit.com/mintlify-assets/_mintlify/favicons/replit/bmCuvIiWqqoyeE2o/_generated/favicon/apple-touch-icon.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "researchrabbit": {
+    "path": "/official-icons/researchrabbit.png",
+    "sourcePage": "https://www.researchrabbit.ai/",
+    "assetUrl": "https://cdn.prod.website-files.com/68367775ca3b1655a71e1698/68f169d618fea3828326bbe2_RR_icon_256.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "rows": {
+    "path": "/official-icons/rows.png",
+    "sourcePage": "https://rows.com/",
+    "assetUrl": "https://rows.com/favicons/apple-touch-icon.png?v=1",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "runway": {
+    "path": "/official-icons/runway.png",
+    "sourcePage": "https://runway.com/",
+    "assetUrl": "https://runway.com/icon.png?icon.35ps9bmugbe1e.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "semantic-scholar": {
+    "path": "/official-icons/semantic-scholar.png",
+    "sourcePage": "https://www.semanticscholar.org/",
+    "assetUrl": "https://cdn.semanticscholar.org/002d18c212fe7596/img/apple-touch-icon-152x152.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "slidesai": {
+    "path": "/official-icons/slidesai.png",
+    "sourcePage": "https://www.slidesai.io/",
+    "assetUrl": "https://www.slidesai.io/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "soundraw": {
+    "path": "/official-icons/soundraw.png",
+    "sourcePage": "https://soundraw.io/",
+    "assetUrl": "https://soundraw.io/assets/apple-touch-icon-4ffadde212293f472dc6fde485807f0a51992631e0f2d9169dfac04b84d5e98e.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "speechify": {
+    "path": "/official-icons/speechify.png",
+    "sourcePage": "https://speechify.com/",
+    "assetUrl": "https://speechify.com/apple-icon.png?apple-icon.0ek7crgmoxfjk.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "stable-diffusion": {
+    "path": "/official-icons/stable-diffusion.png",
+    "sourcePage": "https://stability.ai/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/6213c340453c3f502425776e/804f0e8b-0028-4262-a8b0-b9f1c5de72c0/favicon.ico?format=100w",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "suno": {
+    "path": "/official-icons/suno.png",
+    "sourcePage": "https://suno.com/",
+    "assetUrl": "https://cdn-o.suno.com/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "synthesia": {
+    "path": "/official-icons/synthesia.png",
+    "sourcePage": "https://www.synthesia.io/",
+    "assetUrl": "https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/6618fd69d436784c0bba5e9e_webclip.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "taskade": {
+    "path": "/official-icons/taskade.png",
+    "sourcePage": "https://www.taskade.com/",
+    "assetUrl": "https://www.taskade.com/static_images/brand/taskade-app-icon-2026-12-02-180.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "tldv": {
+    "path": "/official-icons/tldv.png",
+    "sourcePage": "https://tldv.io/",
+    "assetUrl": "https://tldv.io/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "trinka": {
+    "path": "/official-icons/trinka.png",
+    "sourcePage": "https://www.trinka.ai/",
+    "assetUrl": "https://www.trinka.ai/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "typeform": {
+    "path": "/official-icons/typeform.png",
+    "sourcePage": "https://www.typeform.com/",
+    "assetUrl": "https://cdn.prod.website-files.com/66ffe2174aa8e8d5661c2708/68b6f00951eb33cd19b77288_Frame%201867174.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "udio": {
+    "path": "/official-icons/udio.png",
+    "sourcePage": "https://www.udio.com/",
+    "assetUrl": "https://www.udio.com/favicon.ico?favicon.2fjj5kpqr5_sf.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "v0": {
+    "path": "/official-icons/v0.png",
+    "sourcePage": "https://v0.app/",
+    "assetUrl": "https://v0.app/assets/icon.svg",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "veed": {
+    "path": "/official-icons/veed.png",
+    "sourcePage": "https://www.veed.io/",
+    "assetUrl": "https://www.veed.io/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "voiceflow": {
+    "path": "/official-icons/voiceflow.png",
+    "sourcePage": "https://www.voiceflow.com/",
+    "assetUrl": "https://www.voiceflow.com/webclip.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "whisper": {
+    "path": "/official-icons/whisper.png",
+    "sourcePage": "https://openai.com/research/whisper",
+    "assetUrl": "https://openai.com/apple-icon.png?apple-icon.3o0tf8iy4mx7y.png",
+    "kind": "provider-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "wordtune": {
+    "path": "/official-icons/wordtune.png",
+    "sourcePage": "https://www.wordtune.com/",
+    "assetUrl": "https://cdn.prod.website-files.com/5f7e0f9d75fee6f6f546df46/6672cdfc1b7a70cf85686651_256x256.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "writefull": {
+    "path": "/official-icons/writefull.png",
+    "sourcePage": "https://www.writefull.com/",
+    "assetUrl": "https://www.writefull.com/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "writesonic": {
+    "path": "/official-icons/writesonic.png",
+    "sourcePage": "https://writesonic.com/",
+    "assetUrl": "https://writesonic.com/favicon.ico?favicon.08._zjtz2nb2v.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "yandex-ai": {
+    "path": "/official-icons/yandex-ai.png",
+    "sourcePage": "https://ai.yandex.com/",
+    "assetUrl": "https://avatars.mds.yandex.net/get-lpc/16904900/a06e8ae5-fc1e-4b13-859b-a26a20c7ccb1/orig",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "you-com": {
+    "path": "/official-icons/you-com.png",
+    "sourcePage": "https://you.com/",
+    "assetUrl": "https://you.com/apple-icon.png?apple-icon.04pft1wem7rx8.png",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  },
+  "zapier": {
+    "path": "/official-icons/zapier.png",
+    "sourcePage": "https://zapier.com/",
+    "assetUrl": "https://zapier.com/favicon.ico",
+    "kind": "official-site-icon",
+    "checkedAt": "2026-12-23"
+  }
+}
