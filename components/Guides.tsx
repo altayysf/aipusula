@@ -12,7 +12,7 @@ export default function Guides({lang}:{lang:Lang}){
  <div className="ap-guides">{guides.filter(g=>g.updated===updated).map(g=>
  <Link className="ap-guide ap-reading-card" key={g.slug} href={g.paths[lang]}>
  <img className="story-cover" src={g.cover} width={604} height={294} alt="" loading="lazy"/>
- <h3>{g[lang].title}</h3><p>{g[lang].lead}</p><strong>{tr?"Rehberi oku":"Read guide"} →</strong>
+ <small className="ap-muted">{g[lang].minutes} {tr?"dk okuma":"min read"}</small><h3>{g[lang].title}</h3><p>{g[lang].lead}</p><strong>{tr?"Rehberi oku":"Read guide"} →</strong>
  </Link>)}</div></section>)}
 </main></>
 }

@@ -37,6 +37,8 @@ async function main(){
    const html=await get(path,lang);
    assert.ok(!html.includes('noindex'),path);
    assert.ok(html.includes('rel="canonical" href="https://www.aipusula.com'+path+'"'),path);
+   for(const marker of ['read-map','read-table','read-faq','id="exercise"','id="sources"','<details','id="guide-top"'])assert.ok(html.includes(marker),path+" "+marker);
+   for(const [,anchor] of html.matchAll(/href="#([a-z0-9-]+)"/g))assert.ok(html.includes('id="'+anchor+'"'),path+" "+anchor);
    assert.ok(html.includes('BlogPosting')&&html.includes('ap-sample')&&html.includes('ap-citation'),path);
    const links=Array.from(html.matchAll(/<a [^>]*href="(\/[^"]+)"/g),m=>m[1]);
    assert.ok(links.some(x=>x.startsWith(lang==='tr'?'/en/blog/':'/tr/blog/')),path);
