@@ -1,49 +1,9 @@
-import Image from "next/image";
-
+"use client";
+import {useState,useEffect} from "react";
 import Link from "next/link";
-
-export default function Navbar({ lang }: { lang: "tr" | "en" }) {
-  return (
-    <header className="w-full bg-[#bfbfbf] border-b border-black/10">
-      <div className="mx-auto max-w-6xl px-6 h-14 flex items-center justify-between">
-        <Link href={lang === "tr" ? "/tr" : "/en"} className="font-extrabold text-gray-900">
-          <span className="flex items-center gap-2 font-extrabold text-gray-900 hover:tracking-wide transition-all">
-
-          AI Pusula
-            <Image
-              src="/favicon.png"
-              alt="AI Pusula Logo"
-              width={26}
-              height={26}
-              className="
-                rounded-full
-                shadow-md
-                hover:scale-110
-                transition-transform
-                duration-300
-                ring-1 ring-black/10
-                hover:shadow-[0_0_12px_rgba(0,0,0,0.35)]
-                "
-              />
-          </span>
-
-        </Link>
-
-        <nav className="flex items-center gap-6 text-sm text-gray-800">
-          <Link href={lang === "tr" ? "/tr" : "/en"} className="hover:underline">
-            {lang === "tr" ? "Araçlar" : "Tools"}
-          </Link>
-          <Link href={lang === "tr" ? "/tr/blog" : "/en/blog"} className="hover:underline">
-            {lang === "tr" ? "Blog" : "Blog"}
-          </Link>
-          <Link href={lang === "tr" ? "/tr/hakkimizda" : "/en/about"} className="hover:underline">
-            {lang === "tr" ? "Hakkımızda" : "About"}
-          </Link>
-          <Link href={lang === "tr" ? "/en" : "/tr"} className="hover:underline">
-            {lang === "tr" ? "EN" : "TR"}
-          </Link>
-        </nav>
-      </div>
-    </header>
-  );
+import type { Lang } from "@/data/catalog";
+export default function Navbar({lang,alternate}:{lang:Lang;alternate?:string}){
+ const tr=lang==="tr", base="/"+lang;
+ const [dark,setDark]=useState(false); useEffect(()=>{const v=localStorage.getItem("ap-theme")==="dark";setDark(v);document.documentElement.dataset.theme=v?"dark":"light"},[]);function toggle(){const v=!dark;setDark(v);document.documentElement.dataset.theme=v?"dark":"light";localStorage.setItem("ap-theme",v?"dark":"light")}
+ return <header className="ap-header"><div className="ap-nav ap-wrap"><Link className="ap-brand" href={base} aria-label="AIPusula"><img className="ap-brand-icon" src="/brand-mark.png" alt=""/><span>ai<span>pusula</span></span></Link><nav aria-label={tr?"Ana menü":"Main navigation"}><Link href={base}>{tr?"Keşfet":"Discover"}</Link><Link href={base+(tr?"/asistan":"/assistant")}>{tr?"Pusula Asistanı":"Assistant"}</Link><Link href={base+"/compare"}>{tr?"Karşılaştır":"Compare"}</Link><Link href={base+"/blog"}>{tr?"Rehberler":"Guides"}</Link><Link href={base+(tr?"/hakkimizda":"/about")}>{tr?"Hakkımızda":"About"}</Link></nav><div className="ap-nav-right"><button className="ap-language" onClick={toggle} aria-label={tr?"Temayı değiştir":"Toggle theme"}>{dark?"☀":"☾"}</button><Link className="ap-language" href={alternate??(tr?"/en":"/tr")}>{tr?"EN":"TR"}</Link><Link className="ap-primary" href={base+(tr?"/iletisim":"/contact")}>{tr?"＋ Araç ekle":"＋ Submit tool"}</Link></div></div></header>
 }

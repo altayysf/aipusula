@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local editorial submissions (may contain private contact information)
+/data/admin-drafts.json
+/data/source-status.tmp

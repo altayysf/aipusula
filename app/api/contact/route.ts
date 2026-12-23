@@ -1,117 +1,38 @@
-import { NextResponse } from "next/server";
-import { Resend } from "resend";
-
-type FormType = "email" | "bug" | "tool" | "offer" | "web";
-
-export async function POST(req: Request) {
-  try {
-    // 1) Env kontrol
-    const RESEND_API_KEY = process.env.RESEND_API_KEY;
-    const CONTACT_TO = process.env.CONTACT_TO || "info@aipusula.com";
-
-    if (!RESEND_API_KEY) {
-      return NextResponse.json(
-        { ok: false, error: "RESEND_API_KEY eksik (Vercel env)" },
-        { status: 500 }
-      );
-    }
-
-    // 2) Body parse (JSON bozuksa bile düzgün hata döndür)
-    let body: any;
-    try {
-      body = await req.json();
-    } catch {
-      return NextResponse.json(
-        { ok: false, error: "Geçersiz JSON body (request.json parse edilemedi)" },
-        { status: 400 }
-      );
-    }
-
-    const {
-      type,
-      name,
-      email,
-      message,
-      pageUrl,
-      toolName,
-      toolUrl,
-      company,
-      budget,
-    } = body as {
-      type: FormType;
-      name: string;
-      email: string;
-      message: string;
-      pageUrl?: string;
-      toolName?: string;
-      toolUrl?: string;
-      company?: string;
-      budget?: string;
-    };
-
-    if (!type || !name?.trim() || !email?.trim() || !message?.trim()) {
-      return NextResponse.json(
-        { ok: false, error: "Zorunlu alanlar eksik (type, name, email, message)" },
-        { status: 400 }
-      );
-    }
-
-    // 3) Mail içeriği
-    const subjectMap: Record<FormType, string> = {
-      email: "AI Pusula | İletişim",
-      bug: "AI Pusula | Hata / Öneri",
-      tool: "AI Pusula | Yeni Araç Önerisi",
-      offer: "AI Pusula | İş Birliği / Reklam",
-      web: "AI Pusula | Web Sitesi Talebi",
-    };
-
-    const subject = subjectMap[type] || "AI Pusula | Mesaj";
-
-    const lines = [
-      `Tür: ${type}`,
-      `Ad: ${name}`,
-      `E-posta: ${email}`,
-      "",
-      pageUrl ? `Sayfa: ${pageUrl}` : null,
-      toolName ? `Araç Adı: ${toolName}` : null,
-      toolUrl ? `Araç Link: ${toolUrl}` : null,
-      company ? `Şirket/Marka: ${company}` : null,
-      budget ? `Bütçe: ${budget}` : null,
-      "",
-      "Mesaj:",
-      message,
-    ].filter(Boolean);
-
-    const text = lines.join("\n");
-
-    // 4) Resend gönder
-    const resend = new Resend(RESEND_API_KEY);
-
-    // ✅ FROM: Resend’de doğrulanmadıysa bile çalışması için bunu kullan
-    // (Sonra domain doğrulayınca from'u info@aipusula.com yaparız)
-    const from = "AI Pusula <info@aipusula.com>";
-
-    const { error } = await resend.emails.send({
-      from,
-      to: [CONTACT_TO],
-      subject,
-      email, // reply-to gibi davranması için (bazı hesaplarda etkili)
-      text,
-    } as any);
-
-    if (error) {
-      return NextResponse.json(
-        { ok: false, error: error.message || "Resend error" },
-        { status: 500 }
-      );
-    }
-
-    // 5) Her şey OK
-    return NextResponse.json({ ok: true });
-  } catch (err: any) {
-    return NextResponse.json(
-      { ok: false, error: err?.message || "Server error" },
-      { status: 500 }
-    );
-  }
+import {NextResponse} from "next/server";
+import {Resend} from "resend";
+const topics={email:"İletişim",bug:"Bilgi düzeltme",tool:"Yeni araç önerisi",offer:"İş birliği",web:"Web sitesi talebi"} as const;
+// Best-effort per-instance throttling. Vercel firewall limits are still recommended.
+const limits=new Map<string,{count:number,expires:number}>();
+function allow(key:string){
+ const now=Date.now();
+ for(const [k,v] of limits)if(v.expires<=now)limits.delete(k);
+ const v=limits.get(key);
+ if(v){if(v.count>=5)return false;v.count++;return true}
+ if(limits.size>=5000)return false;
+ limits.set(key,{count:1,expires:now+15*60*1000});return true;
+}
+const fail=(status:number)=>NextResponse.json({ok:false,error:"Request could not be processed"},{status});
+export async function POST(req:Request){
+ try{
+ const origin=req.headers.get("origin");
+ if(origin){try{if(new URL(origin).host!==req.headers.get("host"))return fail(403)}catch{return fail(403)}}
+ if(req.headers.get("sec-fetch-site")==="cross-site")return fail(403);
+ if(!req.headers.get("content-type")?.toLowerCase().startsWith("application/json"))return fail(415);
+ if(Number(req.headers.get("content-length")||0)>20000)return fail(413);
+ if(!allow(process.env.VERCEL==="1"?(req.headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim()||"unknown"):"local"))return fail(429);
+ const reader=req.body?.getReader();if(!reader)return fail(400);
+ const decoder=new TextDecoder();let length=0,raw="";
+ for(;;){const {done,value}=await reader.read();if(done)break;length+=value.byteLength;if(length>20000){await reader.cancel();return fail(413)}raw+=decoder.decode(value,{stream:true})}raw+=decoder.decode();
+ const b=JSON.parse(raw);if(!b||typeof b!=="object")return fail(400);
+ const str=(k:string,max:number)=>typeof b[k]==="string"?b[k].trim().slice(0,max):"";
+ if(str("website",500))return fail(400);
+ const type=str("type",30);if(!Object.prototype.hasOwnProperty.call(topics,type))return fail(400);
+ const name=str("name",100),email=str("email",254),message=str("message",5000),toolName=str("toolName",120),toolUrl=str("toolUrl",500);
+ if(!name||!message||!/^\S+@\S+\.\S+$/.test(email)||/[\r\n]/.test(email))return fail(400);
+ if(type==="tool"){if(!toolName||!toolUrl)return fail(400);try{if(!["http:","https:"].includes(new URL(toolUrl).protocol))return fail(400)}catch{return fail(400)}}
+ const key=process.env.RESEND_API_KEY;if(!key)return fail(503);
+ const text=[ "Tür: "+type,"Ad: "+name,"E-posta: "+email,toolName&&"Araç: "+toolName,toolUrl&&"Bağlantı: "+toolUrl,str("pageUrl",500)&&"Sayfa: "+str("pageUrl",500),str("company",120)&&"Şirket: "+str("company",120),"","Mesaj:",message].filter(Boolean).join("\n");
+ const resend=new Resend(key);const {error}=await resend.emails.send({from:"AI Pusula <info@aipusula.com>",to:[process.env.CONTACT_TO||"info@aipusula.com"],replyTo:email,subject:"AI Pusula | "+topics[type as keyof typeof topics],text});
+ if(error)return fail(502);return NextResponse.json({ok:true});
+ }catch{return fail(400)}
 }
